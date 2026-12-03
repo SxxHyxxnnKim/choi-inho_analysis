@@ -1,0 +1,6 @@
+﻿player_id,season,team,start_date,end_date,days,status,registration_period
+50707,2026,한화,2026-03-28,2026-04-22,26,registered,1
+50707,2026,한화,2026-04-23,2026-05-13,21,unregistered,
+50707,2026,한화,2026-05-14,2026-06-03,21,registered,2
+50707,2026,한화,2026-06-04,2026-06-26,23,unregistered,
+50707,2026,한화,2026-06-27,2026-10-10,106,registered,3

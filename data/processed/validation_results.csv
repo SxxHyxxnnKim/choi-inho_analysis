@@ -1,0 +1,14 @@
+﻿metric,official,calculated,difference,passed
+games,79,79,0,True
+pa,218,218,0,True
+ab,191,191,0,True
+hits,62,62,0,True
+runs,26,26,0,True
+doubles,6,6,0,True
+triples,0,0,0,True
+home_runs,5,5,0,True
+total_bases,83,83,0,True
+rbi,24,24,0,True
+walks,20,20,0,True
+hbp,3,3,0,True
+strikeouts,29,29,0,True
