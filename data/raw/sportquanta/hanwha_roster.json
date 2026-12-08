@@ -1,0 +1,6194 @@
+{
+  "data": [
+    {
+      "id": "pla_01efb4890b4248b682c45516fa9a3c08",
+      "canonical_id": "pla_01efb4890b4248b682c45516fa9a3c08",
+      "external_ids": {
+        "kbo_league_player": "98420",
+        "portal_player": "98420"
+      },
+      "created_at": "2026-05-06T06:27:07.719Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "강동우",
+      "position": "CF",
+      "date_of_birth": "1974-04-20",
+      "headshot_asset_key": "kbo/players/98420.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kang Dong Woo",
+          "shortName": "Kang Dong Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kang Dong Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "강동우",
+          "fullName": "강동우",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_121c77e8b02643dc924f9b2819b0c559",
+      "canonical_id": "pla_121c77e8b02643dc924f9b2819b0c559",
+      "external_ids": {
+        "kbo_league_player": "79720",
+        "portal_player": "79720"
+      },
+      "created_at": "2026-05-06T14:50:42.483Z",
+      "updated_at": "2026-06-21T09:24:35.36Z",
+      "full_name": "강병수",
+      "position": "3B",
+      "date_of_birth": "1984-04-16",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "강병수",
+          "shortName": "강병수",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "강병수"
+        }
+      }
+    },
+    {
+      "id": "pla_1579a5cbbc404a00a92b254ff84e1061",
+      "canonical_id": "pla_1579a5cbbc404a00a92b254ff84e1061",
+      "external_ids": {
+        "kbo_league_player": "93715",
+        "portal_player": "93715"
+      },
+      "created_at": "2026-05-06T14:07:39.535Z",
+      "updated_at": "2026-06-21T09:19:46.43Z",
+      "full_name": "구대성",
+      "position": "P",
+      "date_of_birth": "1969-08-02",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "구대성",
+          "shortName": "구대성",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "구대성"
+        }
+      }
+    },
+    {
+      "id": "pla_49824324e7654c06a8d37ea24f2acae3",
+      "canonical_id": "pla_49824324e7654c06a8d37ea24f2acae3",
+      "external_ids": {
+        "kbo_league_player": "90315",
+        "portal_player": "90315"
+      },
+      "created_at": "2026-05-06T13:56:56.891Z",
+      "updated_at": "2026-06-21T09:23:43.172Z",
+      "full_name": "권준헌",
+      "position": "P",
+      "date_of_birth": "1971-12-01",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "권준헌",
+          "shortName": "권준헌",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "권준헌"
+        }
+      }
+    },
+    {
+      "id": "pla_4f950d5a4c734293afacab8e3c472fdc",
+      "canonical_id": "pla_4f950d5a4c734293afacab8e3c472fdc",
+      "external_ids": {
+        "kbo_league_player": "56794",
+        "portal_player": "56794"
+      },
+      "created_at": "2026-05-05T05:10:06.602Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "권현규",
+      "date_of_birth": "2007-03-23",
+      "headshot_asset_key": "kbo/players/56794.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kwon Hyeon Gyu",
+          "shortName": "Kwon Hyeon Gyu",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kwon Hyeon Gyu",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "권현규",
+          "fullName": "권현규",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_e4c544e4d1354da4ae7898492a884ee3",
+      "canonical_id": "pla_e4c544e4d1354da4ae7898492a884ee3",
+      "external_ids": {
+        "kbo_league_player": "79704",
+        "portal_player": "79704"
+      },
+      "created_at": "2026-05-06T14:57:09.484Z",
+      "updated_at": "2026-06-21T09:19:57.195Z",
+      "full_name": "김강석",
+      "position": "2B",
+      "date_of_birth": "1985-09-08",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김강석",
+          "shortName": "김강석",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김강석"
+        }
+      }
+    },
+    {
+      "id": "pla_0c597811e261418fbc522feb82909e6d",
+      "canonical_id": "pla_0c597811e261418fbc522feb82909e6d",
+      "external_ids": {
+        "kbo_league_player": "76729",
+        "portal_player": "76729"
+      },
+      "created_at": "2026-05-06T13:58:25.889Z",
+      "updated_at": "2026-06-21T09:21:05.933Z",
+      "full_name": "김경선",
+      "position": "P",
+      "date_of_birth": "1983-08-20",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김경선",
+          "shortName": "김경선",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김경선"
+        }
+      }
+    },
+    {
+      "id": "pla_07230f9f6dd444748000bb1c930c562a",
+      "canonical_id": "pla_07230f9f6dd444748000bb1c930c562a",
+      "external_ids": {
+        "kbo_league_player": "53701",
+        "portal_player": "53701"
+      },
+      "created_at": "2026-05-05T04:56:00.067Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "김관우",
+      "position": "P",
+      "date_of_birth": "2003-09-07",
+      "headshot_asset_key": "kbo/players/53701.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김관우",
+          "shortName": "김관우",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김관우"
+        }
+      },
+      "bats": "R"
+    },
+    {
+      "id": "pla_c0e328f9007e4a84ade394526d2b93f5",
+      "canonical_id": "pla_c0e328f9007e4a84ade394526d2b93f5",
+      "external_ids": {
+        "kbo_league_player": "62919",
+        "portal_player": "62919"
+      },
+      "created_at": "2026-05-06T09:25:42.286Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "김기현",
+      "position": "P",
+      "date_of_birth": "1989-04-03",
+      "headshot_asset_key": "kbo/players/62919.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김기현",
+          "shortName": "김기현",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김기현"
+        }
+      }
+    },
+    {
+      "id": "pla_5cb789467c6440dfbf3c97b1d8ae2e03",
+      "canonical_id": "pla_5cb789467c6440dfbf3c97b1d8ae2e03",
+      "external_ids": {
+        "kbo_league_player": "75739",
+        "portal_player": "75739"
+      },
+      "created_at": "2026-05-06T14:00:54.8Z",
+      "updated_at": "2026-06-21T09:19:43.932Z",
+      "full_name": "김동영",
+      "position": "LF",
+      "date_of_birth": "1985-04-02",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김동영",
+          "shortName": "김동영",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김동영"
+        }
+      }
+    },
+    {
+      "id": "pla_160af17912ca43bd9f06e0c8f22efe82",
+      "canonical_id": "pla_160af17912ca43bd9f06e0c8f22efe82",
+      "external_ids": {
+        "kbo_league_player": "56713",
+        "portal_player": "56713"
+      },
+      "created_at": "2026-05-05T05:09:59.108Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "김동휘",
+      "date_of_birth": "2000-03-30",
+      "headshot_asset_key": "kbo/players/56713.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김동휘",
+          "shortName": "김동휘",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김동휘"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_8341a51eab6f46ac9e42503705e260ca",
+      "canonical_id": "pla_8341a51eab6f46ac9e42503705e260ca",
+      "external_ids": {
+        "kbo_league_player": "91523",
+        "portal_player": "91523"
+      },
+      "created_at": "2026-05-06T13:43:31.916Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "김민재",
+      "position": "SS",
+      "date_of_birth": "1973-01-03",
+      "headshot_asset_key": "kbo/players/91523.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Min Jae",
+          "shortName": "Kim Min Jae",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Min Jae",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김민재",
+          "fullName": "김민재",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_50e0e27c1abf49249702dcf9961a2ddc",
+      "canonical_id": "pla_50e0e27c1abf49249702dcf9961a2ddc",
+      "external_ids": {
+        "kbo_league_player": "71708",
+        "portal_player": "71708"
+      },
+      "created_at": "2026-05-06T13:46:21.597Z",
+      "updated_at": "2026-06-21T09:24:28.399Z",
+      "full_name": "김백만",
+      "position": "P",
+      "date_of_birth": "1982-10-12",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김백만",
+          "shortName": "김백만",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김백만"
+        }
+      }
+    },
+    {
+      "id": "pla_cb882752c31e463b907dc16f89353927",
+      "canonical_id": "pla_cb882752c31e463b907dc16f89353927",
+      "external_ids": {
+        "kbo_league_player": "96777",
+        "portal_player": "96777"
+      },
+      "created_at": "2026-05-06T13:43:31.916Z",
+      "updated_at": "2026-06-21T09:20:50.426Z",
+      "full_name": "김수연",
+      "position": "RF",
+      "date_of_birth": "1977-05-28",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김수연",
+          "shortName": "김수연",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김수연"
+        }
+      }
+    },
+    {
+      "id": "pla_3a36f6f3dfa147debf36c80b6533feff",
+      "canonical_id": "pla_3a36f6f3dfa147debf36c80b6533feff",
+      "external_ids": {
+        "kbo_league_player": "61710",
+        "portal_player": "61710"
+      },
+      "created_at": "2026-05-06T13:43:17.419Z",
+      "updated_at": "2026-06-21T09:20:47.628Z",
+      "full_name": "김용호",
+      "position": "DH",
+      "date_of_birth": "1986-03-29",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김용호",
+          "shortName": "김용호",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김용호"
+        }
+      }
+    },
+    {
+      "id": "pla_5f111f8ff12d417b99df23a228612031",
+      "canonical_id": "pla_5f111f8ff12d417b99df23a228612031",
+      "external_ids": {
+        "kbo_league_player": "60759",
+        "portal_player": "60759"
+      },
+      "created_at": "2026-05-06T16:07:40.798Z",
+      "updated_at": "2026-06-21T09:23:52.905Z",
+      "full_name": "김재우",
+      "date_of_birth": "1991-10-22",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김재우",
+          "shortName": "김재우",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김재우"
+        }
+      }
+    },
+    {
+      "id": "pla_bbb581064e6e4ceb861fd9c6b798d39f",
+      "canonical_id": "pla_bbb581064e6e4ceb861fd9c6b798d39f",
+      "external_ids": {
+        "kbo_league_player": "98776",
+        "portal_player": "98776"
+      },
+      "created_at": "2026-05-06T13:53:06.26Z",
+      "updated_at": "2026-06-21T09:24:29.337Z",
+      "full_name": "김재현",
+      "position": "P",
+      "date_of_birth": "1979-09-07",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김재현",
+          "shortName": "김재현",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김재현"
+        }
+      }
+    },
+    {
+      "id": "pla_288eae097d354e71b9510fc5b245733c",
+      "canonical_id": "pla_288eae097d354e71b9510fc5b245733c",
+      "external_ids": {
+        "kbo_league_player": "79761",
+        "portal_player": "79761"
+      },
+      "created_at": "2026-05-06T15:14:07.808Z",
+      "updated_at": "2026-06-21T09:21:16.009Z",
+      "full_name": "김주",
+      "position": "P",
+      "date_of_birth": "1989-03-02",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김주",
+          "shortName": "김주",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김주"
+        }
+      }
+    },
+    {
+      "id": "pla_de58ed590a1b47988ddf52b7a1777e29",
+      "canonical_id": "pla_de58ed590a1b47988ddf52b7a1777e29",
+      "external_ids": {
+        "kbo_league_player": "56704",
+        "portal_player": "56704"
+      },
+      "created_at": "2026-05-05T05:09:51.867Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "김준수",
+      "date_of_birth": "2007-03-27",
+      "headshot_asset_key": "kbo/players/56704.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김준수",
+          "shortName": "김준수",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김준수"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_d6a56173dc1b4dceaf4e8e91c198dff3",
+      "canonical_id": "pla_d6a56173dc1b4dceaf4e8e91c198dff3",
+      "external_ids": {
+        "kbo_league_player": "53702",
+        "portal_player": "53702"
+      },
+      "created_at": "2026-05-05T04:55:59.597Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "김해찬",
+      "date_of_birth": "2004-05-25",
+      "headshot_asset_key": "kbo/players/53702.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김해찬",
+          "shortName": "김해찬",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김해찬"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_68d51238749e43b0bc1d483039d85b95",
+      "canonical_id": "pla_68d51238749e43b0bc1d483039d85b95",
+      "external_ids": {
+        "kbo_league_player": "76169",
+        "portal_player": "76169"
+      },
+      "created_at": "2026-05-06T14:01:12.521Z",
+      "updated_at": "2026-06-21T09:24:30.36Z",
+      "full_name": "김회권",
+      "position": "P",
+      "date_of_birth": "1986-04-10",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김회권",
+          "shortName": "김회권",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김회권"
+        }
+      }
+    },
+    {
+      "id": "pla_c8b97dc7f77e457f87414955af3c81c3",
+      "canonical_id": "pla_c8b97dc7f77e457f87414955af3c81c3",
+      "external_ids": {
+        "kbo_league_player": "52717",
+        "portal_player": "52717"
+      },
+      "created_at": "2026-05-05T04:54:34.899Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "노석진",
+      "date_of_birth": "2003-01-31",
+      "headshot_asset_key": "kbo/players/52717.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "노석진",
+          "shortName": "노석진",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "노석진"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_b587548da9164ad695836e7d62c50ab0",
+      "canonical_id": "pla_b587548da9164ad695836e7d62c50ab0",
+      "external_ids": {
+        "kbo_league_player": "60729",
+        "portal_player": "60729"
+      },
+      "created_at": "2026-05-06T13:59:05.719Z",
+      "updated_at": "2026-06-21T09:19:43.728Z",
+      "full_name": "데폴라",
+      "position": "P",
+      "date_of_birth": "1982-12-31",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "데폴라",
+          "shortName": "데폴라",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "데폴라"
+        }
+      }
+    },
+    {
+      "id": "pla_dd431807a8b54fd4aa8d75bb443892a1",
+      "canonical_id": "pla_dd431807a8b54fd4aa8d75bb443892a1",
+      "external_ids": {
+        "kbo_league_player": "79725",
+        "portal_player": "79725"
+      },
+      "created_at": "2026-05-06T14:42:25.843Z",
+      "updated_at": "2026-06-21T09:24:33.696Z",
+      "full_name": "디아즈",
+      "position": "RF",
+      "date_of_birth": "1981-12-10",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "디아즈",
+          "shortName": "디아즈",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "디아즈"
+        }
+      }
+    },
+    {
+      "id": "pla_da1c76f195f4497d992f45efee605662",
+      "canonical_id": "pla_da1c76f195f4497d992f45efee605662",
+      "external_ids": {
+        "kbo_league_player": "65733",
+        "portal_player": "65733"
+      },
+      "created_at": "2026-05-06T09:34:49.019Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "모건",
+      "position": "CF",
+      "date_of_birth": "1980-07-02",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Morgan Nyjer",
+          "shortName": "Morgan Nyjer",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Morgan Nyjer",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "모건",
+          "fullName": "모건",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_4601ee5aefd544f5a6b8bd5683a6541d",
+      "canonical_id": "pla_4601ee5aefd544f5a6b8bd5683a6541d",
+      "external_ids": {
+        "kbo_league_player": "73720",
+        "portal_player": "73720"
+      },
+      "created_at": "2026-05-06T14:14:39.945Z",
+      "updated_at": "2026-06-21T09:21:09.846Z",
+      "full_name": "문용민",
+      "position": "P",
+      "date_of_birth": "1980-12-06",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "문용민",
+          "shortName": "문용민",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "문용민"
+        }
+      }
+    },
+    {
+      "id": "pla_bd365035683d4e3ea715d9ca9101cb77",
+      "canonical_id": "pla_bd365035683d4e3ea715d9ca9101cb77",
+      "external_ids": {
+        "kbo_league_player": "61727",
+        "portal_player": "61727"
+      },
+      "created_at": "2026-05-06T06:27:07.719Z",
+      "updated_at": "2026-06-21T09:18:33.931Z",
+      "full_name": "바티스타",
+      "position": "P",
+      "date_of_birth": "1980-08-23",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "바티스타",
+          "shortName": "바티스타",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "바티스타"
+        }
+      }
+    },
+    {
+      "id": "pla_8de20bfa35a9483ebffc299f7ebaec3b",
+      "canonical_id": "pla_8de20bfa35a9483ebffc299f7ebaec3b",
+      "external_ids": {
+        "kbo_league_player": "78758",
+        "portal_player": "78758"
+      },
+      "created_at": "2026-05-06T08:26:17.947Z",
+      "updated_at": "2026-06-21T09:19:14.261Z",
+      "full_name": "박상규",
+      "position": "LF",
+      "date_of_birth": "1989-05-02",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "박상규",
+          "shortName": "박상규",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "박상규"
+        }
+      }
+    },
+    {
+      "id": "pla_3edf49882fc84425b28980a48736a3c8",
+      "canonical_id": "pla_3edf49882fc84425b28980a48736a3c8",
+      "external_ids": {
+        "kbo_league_player": "56706",
+        "portal_player": "56706"
+      },
+      "created_at": "2026-05-05T05:09:53.535Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "박주진",
+      "date_of_birth": "2007-03-17",
+      "headshot_asset_key": "kbo/players/56706.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "박주진",
+          "shortName": "박주진",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "박주진"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_951d532c0ca942799b4b10603d961747",
+      "canonical_id": "pla_951d532c0ca942799b4b10603d961747",
+      "external_ids": {
+        "kbo_league_player": "62761",
+        "portal_player": "62761"
+      },
+      "created_at": "2026-05-06T14:49:34.627Z",
+      "updated_at": "2026-06-21T09:19:56.705Z",
+      "full_name": "박찬호",
+      "position": "P",
+      "date_of_birth": "1973-06-30",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "박찬호",
+          "shortName": "박찬호",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "박찬호"
+        }
+      }
+    },
+    {
+      "id": "pla_171b65476f8e426e83cb206860311087",
+      "canonical_id": "pla_171b65476f8e426e83cb206860311087",
+      "external_ids": {
+        "kbo_league_player": "62730",
+        "portal_player": "62730"
+      },
+      "created_at": "2026-05-06T14:50:39.84Z",
+      "updated_at": "2026-06-21T09:21:14.052Z",
+      "full_name": "배스",
+      "position": "P",
+      "date_of_birth": "1982-01-06",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "배스",
+          "shortName": "배스",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "배스"
+        }
+      }
+    },
+    {
+      "id": "pla_740066a0e6e447ff8c324d57ed42ae8e",
+      "canonical_id": "pla_740066a0e6e447ff8c324d57ed42ae8e",
+      "external_ids": {
+        "kbo_league_player": "75705",
+        "portal_player": "75705"
+      },
+      "created_at": "2026-05-06T08:32:41.668Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "백승룡",
+      "position": "3B",
+      "date_of_birth": "1982-08-16",
+      "headshot_asset_key": "kbo/players/75705.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Baek Seung Ryong",
+          "shortName": "Baek Seung Ryong",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Baek Seung Ryong",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "백승룡",
+          "fullName": "백승룡",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_ac668c8df9cd44489624392aa0f78a7f",
+      "canonical_id": "pla_ac668c8df9cd44489624392aa0f78a7f",
+      "external_ids": {
+        "kbo_league_player": "60727",
+        "portal_player": "60727"
+      },
+      "created_at": "2026-05-06T16:02:54.27Z",
+      "updated_at": "2026-06-21T09:20:01.501Z",
+      "full_name": "부에노",
+      "position": "P",
+      "date_of_birth": "1981-03-05",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "부에노",
+          "shortName": "부에노",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "부에노"
+        }
+      }
+    },
+    {
+      "id": "pla_6ce11dad50b64beeb38d434dbc6adc26",
+      "canonical_id": "pla_6ce11dad50b64beeb38d434dbc6adc26",
+      "external_ids": {
+        "kbo_league_player": "62731",
+        "portal_player": "62731"
+      },
+      "created_at": "2026-05-06T15:08:21.436Z",
+      "updated_at": "2026-06-21T09:21:15.792Z",
+      "full_name": "션헨",
+      "position": "P",
+      "date_of_birth": "1981-04-23",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "션헨",
+          "shortName": "션헨",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "션헨"
+        }
+      }
+    },
+    {
+      "id": "pla_e62f584f056f4047b588244c373a2acf",
+      "canonical_id": "pla_e62f584f056f4047b588244c373a2acf",
+      "external_ids": {
+        "kbo_league_player": "97103",
+        "portal_player": "97103"
+      },
+      "created_at": "2026-05-06T13:44:31.434Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "손지환",
+      "position": "3B",
+      "date_of_birth": "1978-11-13",
+      "headshot_asset_key": "kbo/players/97103.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Son Ji Hwan",
+          "shortName": "Son Ji Hwan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Son Ji Hwan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "손지환",
+          "fullName": "손지환",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_4347c6afcc8d4132b4667d810a2b2f15",
+      "canonical_id": "pla_4347c6afcc8d4132b4667d810a2b2f15",
+      "external_ids": {
+        "kbo_league_player": "89770",
+        "portal_player": "89770"
+      },
+      "created_at": "2026-05-06T13:44:13.917Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "송진우",
+      "position": "P",
+      "date_of_birth": "1966-02-16",
+      "headshot_asset_key": "kbo/players/89770.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Song Jin Woo",
+          "shortName": "Song Jin Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Song Jin Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "송진우",
+          "fullName": "송진우",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_5d632a0946d44c8294f61a844803e9dc",
+      "canonical_id": "pla_5d632a0946d44c8294f61a844803e9dc",
+      "external_ids": {
+        "kbo_league_player": "98742",
+        "portal_player": "98742"
+      },
+      "created_at": "2026-05-06T13:43:17.419Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "신경현",
+      "position": "C",
+      "date_of_birth": "1975-11-28",
+      "headshot_asset_key": "kbo/players/98742.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Shin Kyung Hyun",
+          "shortName": "Shin Kyung Hyun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Shin Kyung Hyun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "신경현",
+          "fullName": "신경현",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_03386643b0064d4689c85c539aa0ffe0",
+      "canonical_id": "pla_03386643b0064d4689c85c539aa0ffe0",
+      "external_ids": {
+        "kbo_league_player": "72739",
+        "portal_player": "72739"
+      },
+      "created_at": "2026-05-06T14:11:46.927Z",
+      "updated_at": "2026-06-21T09:21:09.168Z",
+      "full_name": "신주영",
+      "position": "P",
+      "date_of_birth": "1984-02-15",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "신주영",
+          "shortName": "신주영",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "신주영"
+        }
+      }
+    },
+    {
+      "id": "pla_b4d8090453d14f87bb7e98bc89d3f330",
+      "canonical_id": "pla_b4d8090453d14f87bb7e98bc89d3f330",
+      "external_ids": {
+        "kbo_league_player": "76763",
+        "portal_player": "76763"
+      },
+      "created_at": "2026-05-06T16:10:35.055Z",
+      "updated_at": "2026-06-21T09:23:53.512Z",
+      "full_name": "신해수",
+      "position": "P",
+      "date_of_birth": "1987-11-30",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "신해수",
+          "shortName": "신해수",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "신해수"
+        }
+      }
+    },
+    {
+      "id": "pla_79d660affff54512b852ad599a09f633",
+      "canonical_id": "pla_79d660affff54512b852ad599a09f633",
+      "external_ids": {
+        "kbo_league_player": "76758",
+        "portal_player": "76758"
+      },
+      "created_at": "2026-05-06T14:26:36.477Z",
+      "updated_at": "2026-06-21T09:19:53.002Z",
+      "full_name": "안영진",
+      "position": "P",
+      "date_of_birth": "1983-09-03",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "안영진",
+          "shortName": "안영진",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "안영진"
+        }
+      }
+    },
+    {
+      "id": "pla_eedd6661c4d34a408955425d0465c796",
+      "canonical_id": "pla_eedd6661c4d34a408955425d0465c796",
+      "external_ids": {
+        "kbo_league_player": "64737",
+        "portal_player": "64737"
+      },
+      "created_at": "2026-05-06T08:36:01.201Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "앨버스",
+      "position": "P",
+      "date_of_birth": "1985-10-06",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Albers Andrew",
+          "shortName": "Albers Andrew",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Albers Andrew",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "앨버스",
+          "fullName": "앨버스",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_192e6f02296a462fa33f9a207c227f52",
+      "canonical_id": "pla_192e6f02296a462fa33f9a207c227f52",
+      "external_ids": {
+        "kbo_league_player": "76759",
+        "portal_player": "76759"
+      },
+      "created_at": "2026-05-06T14:21:49.178Z",
+      "updated_at": "2026-06-21T09:23:45.322Z",
+      "full_name": "양승진",
+      "position": "P",
+      "date_of_birth": "1987-04-19",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "양승진",
+          "shortName": "양승진",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "양승진"
+        }
+      }
+    },
+    {
+      "id": "pla_b3db4628cf5649ca834f733d51cc56b0",
+      "canonical_id": "pla_b3db4628cf5649ca834f733d51cc56b0",
+      "external_ids": {
+        "kbo_league_player": "73856",
+        "portal_player": "73856"
+      },
+      "created_at": "2026-05-06T15:02:03.005Z",
+      "updated_at": "2026-06-21T09:24:36.077Z",
+      "full_name": "양승학",
+      "position": "RF",
+      "date_of_birth": "1984-01-20",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "양승학",
+          "shortName": "양승학",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "양승학"
+        }
+      }
+    },
+    {
+      "id": "pla_c6af54eec6874e289b10f9ac1faa4fdc",
+      "canonical_id": "pla_c6af54eec6874e289b10f9ac1faa4fdc",
+      "external_ids": {
+        "kbo_league_player": "76743",
+        "portal_player": "76743"
+      },
+      "created_at": "2026-05-06T06:30:36.081Z",
+      "updated_at": "2026-06-21T09:18:39.207Z",
+      "full_name": "연경흠",
+      "position": "RF",
+      "date_of_birth": "1983-09-14",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "연경흠",
+          "shortName": "연경흠",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "연경흠"
+        }
+      }
+    },
+    {
+      "id": "pla_f2f53b3a52cf4b94aa5d2c407ff156b9",
+      "canonical_id": "pla_f2f53b3a52cf4b94aa5d2c407ff156b9",
+      "external_ids": {
+        "kbo_league_player": "79727",
+        "portal_player": "79727"
+      },
+      "created_at": "2026-05-06T15:06:56.682Z",
+      "updated_at": "2026-06-21T09:19:57.809Z",
+      "full_name": "연지",
+      "position": "P",
+      "date_of_birth": "1977-01-05",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "연지",
+          "shortName": "연지",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "연지"
+        }
+      }
+    },
+    {
+      "id": "pla_289b274a45564579a4de403d93b9e830",
+      "canonical_id": "pla_289b274a45564579a4de403d93b9e830",
+      "external_ids": {
+        "kbo_league_player": "61726",
+        "portal_player": "61726"
+      },
+      "created_at": "2026-05-06T14:08:46.683Z",
+      "updated_at": "2026-06-21T09:24:31.514Z",
+      "full_name": "오넬리",
+      "date_of_birth": "1983-05-26",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "오넬리",
+          "shortName": "오넬리",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "오넬리"
+        }
+      }
+    },
+    {
+      "id": "pla_b20756a93a9d4f4491cc1145db566086",
+      "canonical_id": "pla_b20756a93a9d4f4491cc1145db566086",
+      "external_ids": {
+        "kbo_league_player": "75736",
+        "portal_player": "75736"
+      },
+      "created_at": "2026-05-06T06:37:39.194Z",
+      "updated_at": "2026-06-21T09:23:30.313Z",
+      "full_name": "오재필",
+      "position": "LF",
+      "date_of_birth": "1982-07-27",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "오재필",
+          "shortName": "오재필",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "오재필"
+        }
+      }
+    },
+    {
+      "id": "pla_45b2a44d4aea42648289af404ef8bea3",
+      "canonical_id": "pla_45b2a44d4aea42648289af404ef8bea3",
+      "external_ids": {
+        "kbo_league_player": "74761",
+        "portal_player": "74761"
+      },
+      "created_at": "2026-05-06T14:22:12.065Z",
+      "updated_at": "2026-06-21T09:23:45.897Z",
+      "full_name": "윤경영",
+      "position": "P",
+      "date_of_birth": "1980-08-12",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "윤경영",
+          "shortName": "윤경영",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "윤경영"
+        }
+      }
+    },
+    {
+      "id": "pla_c2fa6a7fb670477bbc17e4ace8f80bc3",
+      "canonical_id": "pla_c2fa6a7fb670477bbc17e4ace8f80bc3",
+      "external_ids": {
+        "kbo_league_player": "78730",
+        "portal_player": "78730"
+      },
+      "created_at": "2026-05-06T08:34:23.221Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "윤기호",
+      "position": "P",
+      "date_of_birth": "1988-07-28",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Yun Ki Ho",
+          "shortName": "Yun Ki Ho",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Yun Ki Ho",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "윤기호",
+          "fullName": "윤기호",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_7b0d941cef3d4b1a933f40cbc97f0444",
+      "canonical_id": "pla_7b0d941cef3d4b1a933f40cbc97f0444",
+      "external_ids": {
+        "kbo_league_player": "98808",
+        "portal_player": "98808"
+      },
+      "created_at": "2026-05-06T13:43:31.916Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "윤재국",
+      "position": "LF",
+      "date_of_birth": "1975-05-05",
+      "headshot_asset_key": "kbo/players/98808.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Yoon Jae Kuk",
+          "shortName": "Yoon Jae Kuk",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Yoon Jae Kuk",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "윤재국",
+          "fullName": "윤재국",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_bc1ac3aae350401da354f2eb50ce8951",
+      "canonical_id": "pla_bc1ac3aae350401da354f2eb50ce8951",
+      "external_ids": {
+        "kbo_league_player": "93225",
+        "portal_player": "93225"
+      },
+      "created_at": "2026-05-06T13:43:31.916Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "이도형",
+      "position": "1B",
+      "date_of_birth": "1975-05-24",
+      "headshot_asset_key": "kbo/players/93225.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Do Hyung",
+          "shortName": "Lee Do Hyung",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Do Hyung",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이도형",
+          "fullName": "이도형",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_aa01230497094f5c9b6abf7c3b0b2ce3",
+      "canonical_id": "pla_aa01230497094f5c9b6abf7c3b0b2ce3",
+      "external_ids": {
+        "kbo_league_player": "74620",
+        "portal_player": "74620"
+      },
+      "created_at": "2026-05-06T13:44:15.151Z",
+      "updated_at": "2026-06-21T09:24:27.103Z",
+      "full_name": "이동현",
+      "position": "P",
+      "date_of_birth": "1979-11-15",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이동현",
+          "shortName": "이동현",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이동현"
+        }
+      }
+    },
+    {
+      "id": "pla_fe27816350e4470db80dfbc597e949e5",
+      "canonical_id": "pla_fe27816350e4470db80dfbc597e949e5",
+      "external_ids": {
+        "kbo_league_player": "63737",
+        "portal_player": "63737"
+      },
+      "created_at": "2026-05-06T06:27:52.965Z",
+      "updated_at": "2026-06-21T09:20:30.37Z",
+      "full_name": "이브랜드",
+      "position": "P",
+      "date_of_birth": "1983-10-29",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이브랜드",
+          "shortName": "이브랜드",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이브랜드"
+        }
+      }
+    },
+    {
+      "id": "pla_e2874265b0b74284ac81f2500ba785f0",
+      "canonical_id": "pla_e2874265b0b74284ac81f2500ba785f0",
+      "external_ids": {
+        "kbo_league_player": "62796",
+        "portal_player": "62796"
+      },
+      "created_at": "2026-05-06T06:30:36.081Z",
+      "updated_at": "2026-06-21T09:24:15.767Z",
+      "full_name": "이상우",
+      "position": "P",
+      "date_of_birth": "1989-10-08",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이상우",
+          "shortName": "이상우",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이상우"
+        }
+      }
+    },
+    {
+      "id": "pla_8edde56a51164bca84c8125807017c0f",
+      "canonical_id": "pla_8edde56a51164bca84c8125807017c0f",
+      "external_ids": {
+        "kbo_league_player": "78768",
+        "portal_player": "78768"
+      },
+      "created_at": "2026-05-06T16:09:15.706Z",
+      "updated_at": "2026-06-21T09:20:01.728Z",
+      "full_name": "이성호",
+      "position": "C",
+      "date_of_birth": "1985-03-09",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이성호",
+          "shortName": "이성호",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이성호"
+        }
+      }
+    },
+    {
+      "id": "pla_64cf5976881d403e9a5d634aed1170a5",
+      "canonical_id": "pla_64cf5976881d403e9a5d634aed1170a5",
+      "external_ids": {
+        "kbo_league_player": "61765",
+        "portal_player": "61765"
+      },
+      "created_at": "2026-05-06T13:46:10.262Z",
+      "updated_at": "2026-06-21T09:21:02.481Z",
+      "full_name": "이영기",
+      "position": "RF",
+      "date_of_birth": "1992-07-25",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이영기",
+          "shortName": "이영기",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이영기"
+        }
+      }
+    },
+    {
+      "id": "pla_d0694ca47d934dd2998bfb240f0ab230",
+      "canonical_id": "pla_d0694ca47d934dd2998bfb240f0ab230",
+      "external_ids": {
+        "kbo_league_player": "96734",
+        "portal_player": "96734"
+      },
+      "created_at": "2026-05-06T13:43:31.916Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "이영우",
+      "position": "LF",
+      "date_of_birth": "1973-11-27",
+      "headshot_asset_key": "kbo/players/96734.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Young Woo",
+          "shortName": "Lee Young Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Young Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이영우",
+          "fullName": "이영우",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_e0627e449b224e7a86b7e81150a42d01",
+      "canonical_id": "pla_e0627e449b224e7a86b7e81150a42d01",
+      "external_ids": {
+        "kbo_league_player": "56705",
+        "portal_player": "56705"
+      },
+      "created_at": "2026-05-05T05:09:53.013Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "이재환",
+      "date_of_birth": "2006-05-03",
+      "headshot_asset_key": "kbo/players/56705.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이재환",
+          "shortName": "이재환",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이재환"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_3144851188b74767bdd741570e928059",
+      "canonical_id": "pla_3144851188b74767bdd741570e928059",
+      "external_ids": {
+        "kbo_league_player": "55706",
+        "portal_player": "55706"
+      },
+      "created_at": "2026-05-05T05:07:12.326Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "이지성",
+      "date_of_birth": "2005-11-29",
+      "headshot_asset_key": "kbo/players/55706.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Ji Sung",
+          "shortName": "Lee Ji Sung",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Ji Sung",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이지성",
+          "fullName": "이지성",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_5d766d8a1be54927b171a10f472edb08",
+      "canonical_id": "pla_5d766d8a1be54927b171a10f472edb08",
+      "external_ids": {
+        "kbo_league_player": "62793",
+        "portal_player": "62793"
+      },
+      "created_at": "2026-05-06T08:18:48.888Z",
+      "updated_at": "2026-06-21T09:18:43.282Z",
+      "full_name": "임경훈",
+      "position": "2B",
+      "date_of_birth": "1989-08-30",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "임경훈",
+          "shortName": "임경훈",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "임경훈"
+        }
+      }
+    },
+    {
+      "id": "pla_49360f7dc11443b997d65b6b56ec0038",
+      "canonical_id": "pla_49360f7dc11443b997d65b6b56ec0038",
+      "external_ids": {
+        "kbo_league_player": "72458",
+        "portal_player": "72458"
+      },
+      "created_at": "2026-05-06T06:41:01.736Z",
+      "updated_at": "2026-06-21T09:20:36.15Z",
+      "full_name": "임세업",
+      "position": "LF",
+      "date_of_birth": "1983-09-01",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "임세업",
+          "shortName": "임세업",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "임세업"
+        }
+      }
+    },
+    {
+      "id": "pla_0f8e6e6a90194323b4147e2cad032cd4",
+      "canonical_id": "pla_0f8e6e6a90194323b4147e2cad032cd4",
+      "external_ids": {
+        "kbo_league_player": "70364",
+        "portal_player": "70364"
+      },
+      "created_at": "2026-05-06T13:47:16.067Z",
+      "updated_at": "2026-06-21T09:19:37.213Z",
+      "full_name": "전근표",
+      "position": "RF",
+      "date_of_birth": "1977-03-05",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "전근표",
+          "shortName": "전근표",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "전근표"
+        }
+      }
+    },
+    {
+      "id": "pla_008a1c780cf14b5ca41485a754985e70",
+      "canonical_id": "pla_008a1c780cf14b5ca41485a754985e70",
+      "external_ids": {
+        "kbo_league_player": "75706",
+        "portal_player": "75706"
+      },
+      "created_at": "2026-05-06T06:27:07.719Z",
+      "updated_at": "2026-06-21T09:18:33.387Z",
+      "full_name": "전현태",
+      "position": "1B",
+      "date_of_birth": "1986-07-09",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "전현태",
+          "shortName": "전현태",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "전현태"
+        }
+      }
+    },
+    {
+      "id": "pla_fe30290a5022466fa3740a15df5ac6fa",
+      "canonical_id": "pla_fe30290a5022466fa3740a15df5ac6fa",
+      "external_ids": {
+        "kbo_league_player": "92704",
+        "portal_player": "92704"
+      },
+      "created_at": "2026-05-06T13:44:59.198Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "정민철",
+      "position": "P",
+      "date_of_birth": "1972-03-28",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jeong Min Chul",
+          "shortName": "Jeong Min Chul",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jeong Min Chul",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "정민철",
+          "fullName": "정민철",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_366e4c8c9eea4e74a9d3dd717b93b483",
+      "canonical_id": "pla_366e4c8c9eea4e74a9d3dd717b93b483",
+      "external_ids": {
+        "kbo_league_player": "77746",
+        "portal_player": "77746"
+      },
+      "created_at": "2026-05-06T06:27:07.719Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "정민혁",
+      "position": "P",
+      "date_of_birth": "1983-09-14",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jung Min Hyuk",
+          "shortName": "Jung Min Hyuk",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jung Min Hyuk",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "정민혁",
+          "fullName": "정민혁",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_4f074af65cf642ed9e6c711a4c4eb474",
+      "canonical_id": "pla_4f074af65cf642ed9e6c711a4c4eb474",
+      "external_ids": {
+        "kbo_league_player": "53008",
+        "portal_player": "53008"
+      },
+      "created_at": "2026-05-05T04:55:02.171Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "정우성",
+      "position": "C",
+      "date_of_birth": "2002-04-11",
+      "headshot_asset_key": "kbo/players/53008.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "정우성",
+          "shortName": "정우성",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "정우성"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_507cf467281043b396fffa3b7813e9be",
+      "canonical_id": "pla_507cf467281043b396fffa3b7813e9be",
+      "external_ids": {
+        "kbo_league_player": "70240",
+        "portal_player": "70240"
+      },
+      "created_at": "2026-05-06T13:43:17.419Z",
+      "updated_at": "2026-06-21T09:19:27.495Z",
+      "full_name": "정원석",
+      "position": "1B",
+      "date_of_birth": "1977-03-27",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "정원석",
+          "shortName": "정원석",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "정원석"
+        }
+      }
+    },
+    {
+      "id": "pla_393f687ec11a4a869f7704ec09c31dd8",
+      "canonical_id": "pla_393f687ec11a4a869f7704ec09c31dd8",
+      "external_ids": {
+        "kbo_league_player": "64087",
+        "portal_player": "64087"
+      },
+      "created_at": "2026-05-06T09:40:06.527Z",
+      "updated_at": "2026-06-21T09:20:43.837Z",
+      "full_name": "정유철",
+      "position": "2B",
+      "date_of_birth": "1988-11-16",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "정유철",
+          "shortName": "정유철",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "정유철"
+        }
+      }
+    },
+    {
+      "id": "pla_63ad4c712c6c420db9ccb61d53aa0e95",
+      "canonical_id": "pla_63ad4c712c6c420db9ccb61d53aa0e95",
+      "external_ids": {
+        "kbo_league_player": "75762",
+        "portal_player": "75762"
+      },
+      "created_at": "2026-05-06T15:41:54.126Z",
+      "updated_at": "2026-06-21T09:24:38.474Z",
+      "full_name": "정희상",
+      "position": "RF",
+      "date_of_birth": "1982-08-13",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "정희상",
+          "shortName": "정희상",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "정희상"
+        }
+      }
+    },
+    {
+      "id": "pla_1255bd302ae34e248785621170a2f5ca",
+      "canonical_id": "pla_1255bd302ae34e248785621170a2f5ca",
+      "external_ids": {
+        "kbo_league_player": "94836",
+        "portal_player": "94836"
+      },
+      "created_at": "2026-05-06T13:43:50.835Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "조원우",
+      "position": "LF",
+      "date_of_birth": "1971-04-08",
+      "headshot_asset_key": "kbo/players/94836.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Cho Won Woo",
+          "shortName": "Cho Won Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Cho Won Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "조원우",
+          "fullName": "조원우",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_09dd70fa04b5468693d1ccb37c2bc22f",
+      "canonical_id": "pla_09dd70fa04b5468693d1ccb37c2bc22f",
+      "external_ids": {
+        "kbo_league_player": "94330",
+        "portal_player": "94330"
+      },
+      "created_at": "2026-05-06T14:01:36.171Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "최상덕",
+      "position": "P",
+      "date_of_birth": "1971-03-31",
+      "headshot_asset_key": "kbo/players/94330.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Choi Sang Duk",
+          "shortName": "Choi Sang Duk",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Choi Sang Duk",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "최상덕",
+          "fullName": "최상덕",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_4d1f9eba7216447794984646129978fc",
+      "canonical_id": "pla_4d1f9eba7216447794984646129978fc",
+      "external_ids": {
+        "kbo_league_player": "77754",
+        "portal_player": "77754"
+      },
+      "created_at": "2026-05-06T15:15:37.845Z",
+      "updated_at": "2026-06-21T09:23:50.638Z",
+      "full_name": "최연오",
+      "date_of_birth": "1984-03-14",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "최연오",
+          "shortName": "최연오",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "최연오"
+        }
+      }
+    },
+    {
+      "id": "pla_e236c997b9eb4dbaa4d446c6b93e3358",
+      "canonical_id": "pla_e236c997b9eb4dbaa4d446c6b93e3358",
+      "external_ids": {
+        "kbo_league_player": "62741",
+        "portal_player": "62741"
+      },
+      "created_at": "2026-05-06T09:40:06.527Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "최우석",
+      "position": "P",
+      "date_of_birth": "1993-02-06",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Choi Woo Suk",
+          "shortName": "Choi Woo Suk",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Choi Woo Suk",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "최우석",
+          "fullName": "최우석",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_62d18c6004bf4d089659609a9287d909",
+      "canonical_id": "pla_62d18c6004bf4d089659609a9287d909",
+      "external_ids": {
+        "kbo_league_player": "56714",
+        "portal_player": "56714"
+      },
+      "created_at": "2026-05-05T05:09:59.45Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "최윤호",
+      "date_of_birth": "2000-03-06",
+      "headshot_asset_key": "kbo/players/56714.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "최윤호",
+          "shortName": "최윤호",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "최윤호"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_14c5c371bde44111bf4ed94a31c03bfd",
+      "canonical_id": "pla_14c5c371bde44111bf4ed94a31c03bfd",
+      "external_ids": {
+        "kbo_league_player": "77759",
+        "portal_player": "77759"
+      },
+      "created_at": "2026-05-06T13:46:25.316Z",
+      "updated_at": "2026-06-21T09:21:02.787Z",
+      "full_name": "최진호",
+      "date_of_birth": "1984-08-26",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "최진호",
+          "shortName": "최진호",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "최진호"
+        }
+      }
+    },
+    {
+      "id": "pla_9c36f29213b44b5795aa1aedc88fa28a",
+      "canonical_id": "pla_9c36f29213b44b5795aa1aedc88fa28a",
+      "external_ids": {
+        "kbo_league_player": "72139",
+        "portal_player": "72139"
+      },
+      "created_at": "2026-05-06T06:27:07.719Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "추승우",
+      "position": "CF",
+      "date_of_birth": "1979-09-24",
+      "headshot_asset_key": "kbo/players/72139.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Choo Seung Woo",
+          "shortName": "Choo Seung Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Choo Seung Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "추승우",
+          "fullName": "추승우",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_027ebf5e0f824ae1b25950fb9582a31e",
+      "canonical_id": "pla_027ebf5e0f824ae1b25950fb9582a31e",
+      "external_ids": {
+        "kbo_league_player": "60726",
+        "portal_player": "60726"
+      },
+      "created_at": "2026-05-06T15:31:44.525Z",
+      "updated_at": "2026-06-21T09:23:50.667Z",
+      "full_name": "카페얀",
+      "position": "P",
+      "date_of_birth": "1981-01-13",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "카페얀",
+          "shortName": "카페얀",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "카페얀"
+        }
+      }
+    },
+    {
+      "id": "pla_cc838a3ad4a94c17add5642e9585b3b9",
+      "canonical_id": "pla_cc838a3ad4a94c17add5642e9585b3b9",
+      "external_ids": {
+        "kbo_league_player": "64761",
+        "portal_player": "64761"
+      },
+      "created_at": "2026-05-06T08:33:30.632Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "클레이",
+      "position": "P",
+      "date_of_birth": "1988-02-15",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Clay Caleb",
+          "shortName": "Clay Caleb",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Clay Caleb",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "클레이",
+          "fullName": "클레이",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_2a837e2efbee4de6acb6dda71bcf45f7",
+      "canonical_id": "pla_2a837e2efbee4de6acb6dda71bcf45f7",
+      "external_ids": {
+        "kbo_league_player": "64762",
+        "portal_player": "64762"
+      },
+      "created_at": "2026-05-06T09:37:06.232Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "타투스코",
+      "position": "P",
+      "date_of_birth": "1985-03-27",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Ryan Tatusko",
+          "shortName": "Ryan Tatusko",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Ryan Tatusko",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "타투스코",
+          "fullName": "타투스코",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_4eba312331c44b66a609f169c4f80a95",
+      "canonical_id": "pla_4eba312331c44b66a609f169c4f80a95",
+      "external_ids": {
+        "kbo_league_player": "78726",
+        "portal_player": "78726"
+      },
+      "created_at": "2026-05-06T13:43:31.916Z",
+      "updated_at": "2026-06-21T09:24:24.228Z",
+      "full_name": "토마스",
+      "position": "P",
+      "date_of_birth": "1977-10-22",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "토마스",
+          "shortName": "토마스",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "토마스"
+        }
+      }
+    },
+    {
+      "id": "pla_efef8d9d6a114d2eb49c9a2fed4cce72",
+      "canonical_id": "pla_efef8d9d6a114d2eb49c9a2fed4cce72",
+      "external_ids": {
+        "kbo_league_player": "65762",
+        "portal_player": "65762"
+      },
+      "created_at": "2026-05-06T10:29:38.073Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "폭스",
+      "position": "DH",
+      "date_of_birth": "1982-07-20",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Fox Jacob",
+          "shortName": "Fox Jacob",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Fox Jacob",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "폭스",
+          "fullName": "폭스",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_8152526de3604fca807ea9e424b6ebdd",
+      "canonical_id": "pla_8152526de3604fca807ea9e424b6ebdd",
+      "external_ids": {
+        "kbo_league_player": "64746",
+        "portal_player": "64746"
+      },
+      "created_at": "2026-05-06T08:33:30.632Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "피에",
+      "position": "DH",
+      "date_of_birth": "1985-02-08",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Pie Felix",
+          "shortName": "Pie Felix",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Pie Felix",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "피에",
+          "fullName": "피에",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_bb41afba800e49719b0a11ed7ede3dc8",
+      "canonical_id": "pla_bb41afba800e49719b0a11ed7ede3dc8",
+      "external_ids": {
+        "kbo_league_player": "78762",
+        "portal_player": "78762"
+      },
+      "created_at": "2026-05-06T09:39:55.578Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "한윤섭",
+      "position": "SS",
+      "date_of_birth": "1985-09-12",
+      "headshot_asset_key": "kbo/players/78762.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Han Yoon Sep",
+          "shortName": "Han Yoon Sep",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Han Yoon Sep",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "한윤섭",
+          "fullName": "한윤섭",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_f48d78909eb2418cbc3665d6e1d25881",
+      "canonical_id": "pla_f48d78909eb2418cbc3665d6e1d25881",
+      "external_ids": {
+        "kbo_league_player": "79746",
+        "portal_player": "79746"
+      },
+      "created_at": "2026-05-06T09:35:52.14Z",
+      "updated_at": "2026-11-25T11:28:36.236Z",
+      "full_name": "허유강",
+      "position": "P",
+      "date_of_birth": "1986-11-16",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Heo Yu Kang",
+          "shortName": "Heo Yu Kang",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Heo Yu Kang",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "허유강",
+          "fullName": "허유강",
+          "language": "ko"
+        }
+      }
+    },
+    {
+      "id": "pla_44a045d12a2f45f2a24b33ebe5b4dc81",
+      "canonical_id": "pla_44a045d12a2f45f2a24b33ebe5b4dc81",
+      "external_ids": {
+        "kbo_league_player": "61700",
+        "portal_player": "61700"
+      },
+      "created_at": "2026-05-05T10:33:24.424Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "강경학",
+      "jersey_number": "",
+      "position": "SS",
+      "date_of_birth": "1992-08-11",
+      "headshot_asset_key": "kbo/players/61700.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kang Kyung Hak",
+          "shortName": "Kang Kyung Hak",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kang Kyung Hak",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "강경학",
+          "fullName": "강경학",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_325b0008e55746f9b0357c7ee74efc65",
+      "canonical_id": "pla_325b0008e55746f9b0357c7ee74efc65",
+      "external_ids": {
+        "portal_player": "66710"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "강상원",
+      "jersey_number": "",
+      "position": "RF",
+      "headshot_asset_key": "kbo/players/66710.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kang Sang Won",
+          "shortName": "Kang Sang Won",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kang Sang Won",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "강상원",
+          "fullName": "강상원",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_c4587f1453804e359802c5f7e243b833",
+      "canonical_id": "pla_c4587f1453804e359802c5f7e243b833",
+      "external_ids": {
+        "kbo_league_player": "79748",
+        "portal_player": "79748"
+      },
+      "created_at": "2026-05-06T08:49:22.282Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "구본범",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1987-02-08",
+      "headshot_asset_key": "kbo/players/79748.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "구본범",
+          "shortName": "구본범",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "구본범"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_365a596bc190446e915eaa90ab36ee8c",
+      "canonical_id": "pla_365a596bc190446e915eaa90ab36ee8c",
+      "external_ids": {
+        "portal_player": "95158"
+      },
+      "created_at": "2026-05-06T07:10:25.547Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "권용관",
+      "jersey_number": "",
+      "position": "SS",
+      "headshot_asset_key": "kbo/players/95158.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kwon Yong Kwan",
+          "shortName": "Kwon Yong Kwan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kwon Yong Kwan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "권용관",
+          "fullName": "권용관",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_24112586a1c848c28cadee413291e180",
+      "canonical_id": "pla_24112586a1c848c28cadee413291e180",
+      "external_ids": {
+        "portal_player": "72447"
+      },
+      "created_at": "2026-05-05T10:44:08.898Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "권혁",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/72447.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kwon Hyuk",
+          "shortName": "Kwon Hyuk",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kwon Hyuk",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "권혁",
+          "fullName": "권혁",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_3b52e7268744425cac0cecf17a84e28a",
+      "canonical_id": "pla_3b52e7268744425cac0cecf17a84e28a",
+      "external_ids": {
+        "portal_player": "71610"
+      },
+      "created_at": "2026-05-05T10:57:13.167Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김경언",
+      "jersey_number": "",
+      "position": "RF",
+      "headshot_asset_key": "kbo/players/71610.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Kyeong Eon",
+          "shortName": "Kim Kyeong Eon",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Kyeong Eon",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김경언",
+          "fullName": "김경언",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_336dee735eae4bbead1ec94ccdbdc6cf",
+      "canonical_id": "pla_336dee735eae4bbead1ec94ccdbdc6cf",
+      "external_ids": {
+        "kbo_league_player": "60757",
+        "portal_player": "60757"
+      },
+      "created_at": "2026-05-05T11:49:56.119Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "김경태",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1991-02-28",
+      "headshot_asset_key": "kbo/players/60757.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Kyung Tae",
+          "shortName": "Kim Kyung Tae",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Kyung Tae",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김경태",
+          "fullName": "김경태",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_66a75df3fc1149f98c08d175d0dd7c3d",
+      "canonical_id": "pla_66a75df3fc1149f98c08d175d0dd7c3d",
+      "external_ids": {
+        "kbo_league_player": "51713",
+        "portal_player": "51713"
+      },
+      "created_at": "2026-05-05T12:32:17.898Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "김규연",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "2002-08-23",
+      "headshot_asset_key": "kbo/players/51713.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "김규연",
+          "shortName": "김규연",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김규연"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_c5b3480ddef048ba9519bc8ce92afe8f",
+      "canonical_id": "pla_c5b3480ddef048ba9519bc8ce92afe8f",
+      "external_ids": {
+        "portal_player": "67711"
+      },
+      "created_at": "2026-05-05T11:27:07.641Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김기탁",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/67711.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Gi Tak",
+          "shortName": "Kim Gi Tak",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Gi Tak",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김기탁",
+          "fullName": "김기탁",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_441770c15a334390aa74e7a0c02d1c6c",
+      "canonical_id": "pla_441770c15a334390aa74e7a0c02d1c6c",
+      "external_ids": {
+        "portal_player": "67762"
+      },
+      "created_at": "2026-05-05T11:25:03.998Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김성훈",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/67762.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Sung Hun",
+          "shortName": "Kim Sung Hun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Sung Hun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김성훈",
+          "fullName": "김성훈",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_a80c9df109134690a438cfbebe3c3810",
+      "canonical_id": "pla_a80c9df109134690a438cfbebe3c3810",
+      "external_ids": {
+        "kbo_league_player": "60764",
+        "portal_player": "60764"
+      },
+      "created_at": "2026-05-05T10:42:59.458Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "김용주",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1991-10-23",
+      "headshot_asset_key": "kbo/players/60764.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Yong Joo",
+          "shortName": "Kim Yong Joo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Yong Joo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김용주",
+          "fullName": "김용주",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_aa46bc1472d84753abc59b234b6911c6",
+      "canonical_id": "pla_aa46bc1472d84753abc59b234b6911c6",
+      "external_ids": {
+        "portal_player": "66715"
+      },
+      "created_at": "2026-05-05T08:27:23.8Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김인환",
+      "jersey_number": "",
+      "position": "1B",
+      "headshot_asset_key": "kbo/players/66715.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim In Hwan",
+          "shortName": "Kim In Hwan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim In Hwan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김인환",
+          "fullName": "김인환",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_ce966f2e503c46a9a1444473187a0499",
+      "canonical_id": "pla_ce966f2e503c46a9a1444473187a0499",
+      "external_ids": {
+        "portal_player": "66741"
+      },
+      "created_at": "2026-05-05T11:06:09.068Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김재영",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/66741.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Jae Young",
+          "shortName": "Kim Jae Young",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Jae Young",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김재영",
+          "fullName": "김재영",
+          "language": "ko"
+        }
+      },
+      "bats": "R"
+    },
+    {
+      "id": "pla_e9086421b86a4ef4acc98bbd6af2bdec",
+      "canonical_id": "pla_e9086421b86a4ef4acc98bbd6af2bdec",
+      "external_ids": {
+        "portal_player": "66749"
+      },
+      "created_at": "2026-05-05T10:42:10.221Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김주현",
+      "jersey_number": "",
+      "position": "1B",
+      "headshot_asset_key": "kbo/players/66749.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Ju Hyun",
+          "shortName": "Kim Ju Hyun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Ju Hyun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김주현",
+          "fullName": "김주현",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_89d1e691a4f441caa80a9fa2afc0ae18",
+      "canonical_id": "pla_89d1e691a4f441caa80a9fa2afc0ae18",
+      "external_ids": {
+        "portal_player": "67737"
+      },
+      "created_at": "2026-05-05T10:33:24.424Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김진영",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/67737.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Jin Young",
+          "shortName": "Kim Jin Young",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Jin Young",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김진영",
+          "fullName": "김진영",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_26da7c247bb7437197accce833b35c62",
+      "canonical_id": "pla_26da7c247bb7437197accce833b35c62",
+      "external_ids": {
+        "portal_player": "68701"
+      },
+      "created_at": "2026-05-05T10:33:45.48Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김진욱",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/68701.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Jin Wook",
+          "shortName": "Kim Jin Wook",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Jin Wook",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김진욱",
+          "fullName": "김진욱",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_9c2d3f9881bb4e1d9d3dd0ccda76e739",
+      "canonical_id": "pla_9c2d3f9881bb4e1d9d3dd0ccda76e739",
+      "external_ids": {
+        "portal_player": "71752"
+      },
+      "created_at": "2026-05-05T10:42:59.458Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김태균",
+      "jersey_number": "",
+      "position": "1B",
+      "headshot_asset_key": "kbo/players/71752.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Tae Kyun",
+          "shortName": "Kim Tae Kyun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Tae Kyun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김태균",
+          "fullName": "김태균",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_9b7a31b521ea4cfc89c6aa2b11e890a2",
+      "canonical_id": "pla_9b7a31b521ea4cfc89c6aa2b11e890a2",
+      "external_ids": {
+        "portal_player": "77748"
+      },
+      "created_at": "2026-05-05T10:44:08.898Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김혁민",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/77748.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Hyeok Min",
+          "shortName": "Kim Hyeok Min",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Hyeok Min",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김혁민",
+          "fullName": "김혁민",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_2f73eca11185443386a2e856751deef6",
+      "canonical_id": "pla_2f73eca11185443386a2e856751deef6",
+      "external_ids": {
+        "portal_player": "79705"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "김회성",
+      "jersey_number": "",
+      "position": "3B",
+      "headshot_asset_key": "kbo/players/79705.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Hea Sung",
+          "shortName": "Kim Hea Sung",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Hea Sung",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "김회성",
+          "fullName": "김회성",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_7f77f3b177db477d86a544df2dfd66ff",
+      "canonical_id": "pla_7f77f3b177db477d86a544df2dfd66ff",
+      "external_ids": {
+        "kbo_league_player": "50720",
+        "portal_player": "50720"
+      },
+      "created_at": "2026-05-05T11:45:30.067Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "남지민",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "2001-02-12",
+      "headshot_asset_key": "kbo/players/50720.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Nam Ji Min",
+          "shortName": "Nam Ji Min",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Nam Ji Min",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "남지민",
+          "fullName": "남지민",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_9223f85e06e64d5b9712c4c1823b07ec",
+      "canonical_id": "pla_9223f85e06e64d5b9712c4c1823b07ec",
+      "external_ids": {
+        "portal_player": "64704"
+      },
+      "created_at": "2026-05-05T11:25:59.71Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "노태형",
+      "jersey_number": "",
+      "position": "3B",
+      "headshot_asset_key": "kbo/players/64704.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Noh Tae Hyeong",
+          "shortName": "Noh Tae Hyeong",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Noh Tae Hyeong",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "노태형",
+          "fullName": "노태형",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_2c5d99bfa8d049179c0ab09219c43e99",
+      "canonical_id": "pla_2c5d99bfa8d049179c0ab09219c43e99",
+      "external_ids": {
+        "kbo_league_player": "52707",
+        "portal_player": "52707"
+      },
+      "created_at": "2026-05-05T14:16:01.9Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "라미레즈",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1993-11-28",
+      "headshot_asset_key": "kbo/players/52707.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Ramirez Yefry",
+          "shortName": "Ramirez Yefry",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Ramirez Yefry",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "라미레즈",
+          "fullName": "라미레즈",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_c33ad62b205f49d19883c1cdcd7df509",
+      "canonical_id": "pla_c33ad62b205f49d19883c1cdcd7df509",
+      "external_ids": {
+        "kbo_league_player": "66740",
+        "portal_player": "66740"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "로사리오",
+      "jersey_number": "",
+      "position": "DH",
+      "date_of_birth": "1989-02-23",
+      "headshot_asset_key": "kbo/players/66740.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Rosario Wilin",
+          "shortName": "Rosario Wilin",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Rosario Wilin",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "로사리오",
+          "fullName": "로사리오",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_8cfa29716924464da4c0ce38a3c21503",
+      "canonical_id": "pla_8cfa29716924464da4c0ce38a3c21503",
+      "external_ids": {
+        "kbo_league_player": "65742",
+        "portal_player": "65742"
+      },
+      "created_at": "2026-05-05T12:37:26.77Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "로저스",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1985-08-14",
+      "headshot_asset_key": "kbo/players/65742.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Rogers Esmil",
+          "shortName": "Rogers Esmil",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Rogers Esmil",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "로저스",
+          "fullName": "로저스",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_d8b9b2186edc4478a42b9fa1d4ae1db7",
+      "canonical_id": "pla_d8b9b2186edc4478a42b9fa1d4ae1db7",
+      "external_ids": {
+        "kbo_league_player": "55703",
+        "portal_player": "55703"
+      },
+      "created_at": "2026-05-05T08:42:39.847Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "리베라토",
+      "jersey_number": "",
+      "position": "CF",
+      "date_of_birth": "1995-12-18",
+      "headshot_asset_key": "kbo/players/55703.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Liberato Luis",
+          "shortName": "Liberato Luis",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Liberato Luis",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "리베라토",
+          "fullName": "리베라토",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_fe822f2ca4b44f9fa699404dbb69672a",
+      "canonical_id": "pla_fe822f2ca4b44f9fa699404dbb69672a",
+      "external_ids": {
+        "kbo_league_player": "66748",
+        "portal_player": "66748"
+      },
+      "created_at": "2026-05-06T09:42:37.863Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "마에스트리",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1985-07-01",
+      "headshot_asset_key": "kbo/players/66748.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Maestri Alessandro",
+          "shortName": "Maestri Alessandro",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Maestri Alessandro",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "마에스트리",
+          "fullName": "마에스트리",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_1579e49f67b942859a3c88ec3602da65",
+      "canonical_id": "pla_1579e49f67b942859a3c88ec3602da65",
+      "external_ids": {
+        "portal_player": "64554"
+      },
+      "created_at": "2026-05-05T10:34:54.854Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "문동욱",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/64554.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Moon Dong Wook",
+          "shortName": "Moon Dong Wook",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Moon Dong Wook",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "문동욱",
+          "fullName": "문동욱",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_efec1928093f4dabae641aa452fe4273",
+      "canonical_id": "pla_efec1928093f4dabae641aa452fe4273",
+      "external_ids": {
+        "kbo_league_player": "61767",
+        "portal_player": "61767"
+      },
+      "created_at": "2026-05-06T11:10:57.678Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "문재현",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1992-03-06",
+      "headshot_asset_key": "kbo/players/61767.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Moon Jae Hyun",
+          "shortName": "Moon Jae Hyun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Moon Jae Hyun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "문재현",
+          "fullName": "문재현",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_044c247e52f74958bcbc409ff1dc1ee7",
+      "canonical_id": "pla_044c247e52f74958bcbc409ff1dc1ee7",
+      "external_ids": {
+        "kbo_league_player": "54720",
+        "portal_player": "54720"
+      },
+      "created_at": "2026-05-05T21:34:13.862Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "바리아",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1996-07-18",
+      "headshot_asset_key": "kbo/players/54720.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Barria Jaime",
+          "shortName": "Barria Jaime",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Barria Jaime",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "바리아",
+          "fullName": "바리아",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_925b538c1fc04301981fabcfc93ceeda",
+      "canonical_id": "pla_925b538c1fc04301981fabcfc93ceeda",
+      "external_ids": {
+        "kbo_league_player": "74756",
+        "portal_player": "74756"
+      },
+      "created_at": "2026-05-06T06:43:27.503Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "박노민",
+      "jersey_number": "",
+      "position": "C",
+      "date_of_birth": "1985-08-18",
+      "headshot_asset_key": "kbo/players/74756.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "박노민",
+          "shortName": "박노민",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "박노민"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_d3b0efca62da4e469dcc12853fafe8e4",
+      "canonical_id": "pla_d3b0efca62da4e469dcc12853fafe8e4",
+      "external_ids": {
+        "portal_player": "69762"
+      },
+      "created_at": "2026-05-05T11:24:29.532Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "박윤철",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/69762.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Park Yoon Chul",
+          "shortName": "Park Yoon Chul",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Park Yoon Chul",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "박윤철",
+          "fullName": "박윤철",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_fb57ec1c3e9d448dbaefcf7d65210983",
+      "canonical_id": "pla_fb57ec1c3e9d448dbaefcf7d65210983",
+      "external_ids": {
+        "portal_player": "99737"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "박정진",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/99737.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Park Jung Jin",
+          "shortName": "Park Jung Jin",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Park Jung Jin",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "박정진",
+          "fullName": "박정진",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_d923185cda0646d780e87db94b92f3b5",
+      "canonical_id": "pla_d923185cda0646d780e87db94b92f3b5",
+      "external_ids": {
+        "portal_player": "68703"
+      },
+      "created_at": "2026-05-05T10:34:20.932Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "박주홍",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/68703.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "박성웅",
+          "shortName": "박성웅",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "박성웅"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_6bdfb8303e7e451883669658dbbd5020",
+      "canonical_id": "pla_6bdfb8303e7e451883669658dbbd5020",
+      "external_ids": {
+        "portal_player": "64724"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "박준혁",
+      "jersey_number": "",
+      "position": "RF",
+      "headshot_asset_key": "kbo/players/64724.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Park Jun Hyuck",
+          "shortName": "Park Jun Hyuck",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Park Jun Hyuck",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "박준혁",
+          "fullName": "박준혁",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_8d4200ba9bd14ff4bfb2fda13c2a29cb",
+      "canonical_id": "pla_8d4200ba9bd14ff4bfb2fda13c2a29cb",
+      "external_ids": {
+        "portal_player": "63703"
+      },
+      "created_at": "2026-05-05T15:00:23.295Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "박한결",
+      "jersey_number": "",
+      "position": "SS",
+      "headshot_asset_key": "kbo/players/63703.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Park Han Gyeol",
+          "shortName": "Park Han Gyeol",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Park Han Gyeol",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "박한결",
+          "fullName": "박한결",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_911a6e21abc14d19b357559d90959e70",
+      "canonical_id": "pla_911a6e21abc14d19b357559d90959e70",
+      "external_ids": {
+        "kbo_league_player": "50730",
+        "portal_player": "50730"
+      },
+      "created_at": "2026-05-05T16:20:27.444Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "반즈",
+      "jersey_number": "",
+      "position": "RF",
+      "date_of_birth": "1986-05-15",
+      "headshot_asset_key": "kbo/players/50730.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Barnes Brandon",
+          "shortName": "Barnes Brandon",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Barnes Brandon",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "반즈",
+          "fullName": "반즈",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_bb7887f9f46c4669b22d4262101bec67",
+      "canonical_id": "pla_bb7887f9f46c4669b22d4262101bec67",
+      "external_ids": {
+        "portal_player": "56799"
+      },
+      "created_at": "2026-07-26T09:02:16.879Z",
+      "updated_at": "2026-12-08T03:26:30.988Z",
+      "full_name": "브루스 짐머맨",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/56799.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Zimmermann Bruce",
+          "shortName": "Zimmermann Bruce",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Zimmermann Bruce",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "브루스 짐머맨",
+          "shortName": "브루스 짐머맨",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "브루스 짐머맨"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_c16ecafbb5254653ac5d1410b1caa483",
+      "canonical_id": "pla_c16ecafbb5254653ac5d1410b1caa483",
+      "external_ids": {
+        "portal_player": "67742"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "비야누에바",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/67742.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Villanueva Carlos",
+          "shortName": "Villanueva Carlos",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Villanueva Carlos",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "비야누에바",
+          "fullName": "비야누에바",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_af81f6eb1cd9456aa9dfa891c8860b3b",
+      "canonical_id": "pla_af81f6eb1cd9456aa9dfa891c8860b3b",
+      "external_ids": {
+        "kbo_league_player": "68748",
+        "portal_player": "68748"
+      },
+      "created_at": "2026-05-05T12:37:18.483Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "샘슨",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1991-01-06",
+      "headshot_asset_key": "kbo/players/68748.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Keyvius Sampson",
+          "shortName": "Keyvius Sampson",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Keyvius Sampson",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "샘슨",
+          "fullName": "샘슨",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_f3dc10850e814ff481c66dccf9c493f3",
+      "canonical_id": "pla_f3dc10850e814ff481c66dccf9c493f3",
+      "external_ids": {
+        "portal_player": "64759"
+      },
+      "created_at": "2026-05-05T10:33:45.48Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "서균",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/64759.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Seo Kyun",
+          "shortName": "Seo Kyun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Seo Kyun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "서균",
+          "fullName": "서균",
+          "language": "ko"
+        }
+      },
+      "bats": "S"
+    },
+    {
+      "id": "pla_7303efc6ff2244569fa6a1ae163f7d52",
+      "canonical_id": "pla_7303efc6ff2244569fa6a1ae163f7d52",
+      "external_ids": {
+        "kbo_league_player": "66742",
+        "portal_player": "66742"
+      },
+      "created_at": "2026-05-06T11:19:35.199Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "서캠프",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1987-07-16",
+      "headshot_asset_key": "kbo/players/66742.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Surkamp Eric",
+          "shortName": "Surkamp Eric",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Surkamp Eric",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "서캠프",
+          "fullName": "서캠프",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_cb89cbc21f3644b38fe99bbab4be728f",
+      "canonical_id": "pla_cb89cbc21f3644b38fe99bbab4be728f",
+      "external_ids": {
+        "portal_player": "76753"
+      },
+      "created_at": "2026-05-05T10:47:52.847Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "송광민",
+      "jersey_number": "",
+      "position": "3B",
+      "headshot_asset_key": "kbo/players/76753.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Song Kwang Min",
+          "shortName": "Song Kwang Min",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Song Kwang Min",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "송광민",
+          "fullName": "송광민",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_6a9e3105460742fd92de94a1629ee90d",
+      "canonical_id": "pla_6a9e3105460742fd92de94a1629ee90d",
+      "external_ids": {
+        "kbo_league_player": "61156",
+        "portal_player": "61156"
+      },
+      "created_at": "2026-05-05T10:34:20.932Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "송윤준",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1992-07-16",
+      "headshot_asset_key": "kbo/players/61156.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Song Yun Jun",
+          "shortName": "Song Yun Jun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Song Yun Jun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "송윤준",
+          "fullName": "송윤준",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_bd87d6be7de54a0e9c7578d87e447338",
+      "canonical_id": "pla_bd87d6be7de54a0e9c7578d87e447338",
+      "external_ids": {
+        "portal_player": "73801"
+      },
+      "created_at": "2026-05-05T07:54:06.318Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "송은범",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/73801.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Song Eun Beom",
+          "shortName": "Song Eun Beom",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Song Eun Beom",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "송은범",
+          "fullName": "송은범",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_6165fc464c4d4830ac6e151689b94985",
+      "canonical_id": "pla_6165fc464c4d4830ac6e151689b94985",
+      "external_ids": {
+        "kbo_league_player": "60404",
+        "portal_player": "60404"
+      },
+      "created_at": "2026-05-06T07:37:54.29Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "송주호",
+      "jersey_number": "",
+      "position": "CF",
+      "date_of_birth": "1988-07-11",
+      "headshot_asset_key": "kbo/players/60404.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "송주호",
+          "shortName": "송주호",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "송주호"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_27929af57146485f877b19b95d55f3cd",
+      "canonical_id": "pla_27929af57146485f877b19b95d55f3cd",
+      "external_ids": {
+        "portal_player": "74731"
+      },
+      "created_at": "2026-05-05T10:45:40.35Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "송창식",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/74731.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Song Chang Sik",
+          "shortName": "Song Chang Sik",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Song Chang Sik",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "송창식",
+          "fullName": "송창식",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_477df0bb3a65461b81672e4f7e856010",
+      "canonical_id": "pla_477df0bb3a65461b81672e4f7e856010",
+      "external_ids": {
+        "portal_player": "63791"
+      },
+      "created_at": "2026-05-05T14:55:38.915Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "송창현",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/63791.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Song Chang Hyun",
+          "shortName": "Song Chang Hyun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Song Chang Hyun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "송창현",
+          "fullName": "송창현",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_91bcb089b44449b18918e32923076569",
+      "canonical_id": "pla_91bcb089b44449b18918e32923076569",
+      "external_ids": {
+        "portal_player": "64086"
+      },
+      "created_at": "2026-05-05T10:33:17.53Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "신성현",
+      "jersey_number": "",
+      "position": "1B",
+      "headshot_asset_key": "kbo/players/64086.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Shin Seong Hyun",
+          "shortName": "Shin Seong Hyun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Shin Seong Hyun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "신성현",
+          "fullName": "신성현",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_cce2865c6a764e1fb27eee2976bbcd48",
+      "canonical_id": "pla_cce2865c6a764e1fb27eee2976bbcd48",
+      "external_ids": {
+        "kbo_league_player": "50758",
+        "portal_player": "50758"
+      },
+      "created_at": "2026-05-05T11:27:07.641Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "신지후",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "2001-06-12",
+      "headshot_asset_key": "kbo/players/50758.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "신지후",
+          "shortName": "신지후",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "신지후"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_1dfe2d8e574e42d2a347a1cd9ace8d4b",
+      "canonical_id": "pla_1dfe2d8e574e42d2a347a1cd9ace8d4b",
+      "external_ids": {
+        "portal_player": "74167"
+      },
+      "created_at": "2026-05-05T10:42:59.458Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "심수창",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/74167.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Shim Soo Chang",
+          "shortName": "Shim Soo Chang",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Shim Soo Chang",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "심수창",
+          "fullName": "심수창",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_12c03d57d9c1482e9b22f900314c71b3",
+      "canonical_id": "pla_12c03d57d9c1482e9b22f900314c71b3",
+      "external_ids": {
+        "portal_player": "73738"
+      },
+      "created_at": "2026-05-05T10:33:59.06Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "안영명",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/73738.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "An Young Myung",
+          "shortName": "An Young Myung",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "An Young Myung",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "안영명",
+          "fullName": "안영명",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_382173dba28a4e349d21c6d8d146af51",
+      "canonical_id": "pla_382173dba28a4e349d21c6d8d146af51",
+      "external_ids": {
+        "portal_player": "62797"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "양성우",
+      "jersey_number": "",
+      "position": "RF",
+      "headshot_asset_key": "kbo/players/62797.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Yang Sung Woo",
+          "shortName": "Yang Sung Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Yang Sung Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "양성우",
+          "fullName": "양성우",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_6dfbf9c94b454e2590353b1fd54ef4da",
+      "canonical_id": "pla_6dfbf9c94b454e2590353b1fd54ef4da",
+      "external_ids": {
+        "kbo_league_player": "67748",
+        "portal_player": "67748"
+      },
+      "created_at": "2026-05-05T10:43:37.409Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "오간도",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1983-10-05",
+      "headshot_asset_key": "kbo/players/67748.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Ogando Alexi",
+          "shortName": "Ogando Alexi",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Ogando Alexi",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "오간도",
+          "fullName": "오간도",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_b2fdbc0f5b324f9dae873c007cb16ba3",
+      "canonical_id": "pla_b2fdbc0f5b324f9dae873c007cb16ba3",
+      "external_ids": {
+        "kbo_league_player": "53712",
+        "portal_player": "53712"
+      },
+      "created_at": "2026-05-05T16:15:27.279Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "오그레디",
+      "jersey_number": "",
+      "position": "LF",
+      "date_of_birth": "1992-05-17",
+      "headshot_asset_key": "kbo/players/53712.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "O`Grady Brian",
+          "shortName": "O`Grady Brian",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "O`Grady Brian",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "오그레디",
+          "fullName": "오그레디",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_f7f104a4d428426097f07dc35c847c80",
+      "canonical_id": "pla_f7f104a4d428426097f07dc35c847c80",
+      "external_ids": {
+        "portal_player": "69703"
+      },
+      "created_at": "2026-05-05T10:46:26.435Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "오동욱",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/69703.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "오동욱",
+          "shortName": "오동욱",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "오동욱"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_a8df1dbd3f1d4472b239cfee4499e5aa",
+      "canonical_id": "pla_a8df1dbd3f1d4472b239cfee4499e5aa",
+      "external_ids": {
+        "portal_player": "67760"
+      },
+      "created_at": "2026-05-05T12:46:03.241Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "원혁재",
+      "jersey_number": "",
+      "position": "LF",
+      "headshot_asset_key": "kbo/players/67760.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "원혁재",
+          "shortName": "원혁재",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "원혁재"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_020af6e3140c42049e453a7dbf59d2b8",
+      "canonical_id": "pla_020af6e3140c42049e453a7dbf59d2b8",
+      "external_ids": {
+        "kbo_league_player": "53716",
+        "portal_player": "53716"
+      },
+      "created_at": "2026-05-05T18:04:37.039Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "윌리엄스",
+      "jersey_number": "",
+      "position": "LF",
+      "date_of_birth": "1993-09-08",
+      "headshot_asset_key": "kbo/players/53716.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Williams Nicholas",
+          "shortName": "Williams Nicholas",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Williams Nicholas",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "윌리엄스",
+          "fullName": "윌리엄스",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_7f763af8143746b09b42b91ce5c952a8",
+      "canonical_id": "pla_7f763af8143746b09b42b91ce5c952a8",
+      "external_ids": {
+        "kbo_league_player": "56712",
+        "portal_player": "56712"
+      },
+      "created_at": "2026-05-04T11:28:43.501Z",
+      "updated_at": "2026-12-08T03:26:30.988Z",
+      "full_name": "윌켈 에르난데스",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1999-04-13",
+      "headshot_asset_key": "kbo/players/56712.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Hernandez Wilkel",
+          "shortName": "Hernandez Wilkel",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Hernandez Wilkel",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "윌켈 에르난데스",
+          "shortName": "윌켈 에르난데스",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "윌켈 에르난데스"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_c55ced879c1e4c9cae684388c81744e6",
+      "canonical_id": "pla_c55ced879c1e4c9cae684388c81744e6",
+      "external_ids": {
+        "kbo_league_player": "52705",
+        "portal_player": "52705"
+      },
+      "created_at": "2026-05-05T15:34:23.924Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "유상빈",
+      "jersey_number": "",
+      "position": "LF",
+      "date_of_birth": "2000-05-09",
+      "headshot_asset_key": "kbo/players/52705.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Yoo Sang Bin",
+          "shortName": "Yoo Sang Bin",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Yoo Sang Bin",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "유상빈",
+          "fullName": "유상빈",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_5a44eeab5448401ea69942d1d9bb10cd",
+      "canonical_id": "pla_5a44eeab5448401ea69942d1d9bb10cd",
+      "external_ids": {
+        "portal_player": "63464"
+      },
+      "created_at": "2026-05-05T10:33:45.48Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "윤대경",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/63464.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Yun Dae Kyung",
+          "shortName": "Yun Dae Kyung",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Yun Dae Kyung",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "윤대경",
+          "fullName": "윤대경",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_e13d59c53b5b4140a00046393b003827",
+      "canonical_id": "pla_e13d59c53b5b4140a00046393b003827",
+      "external_ids": {
+        "portal_player": "62770"
+      },
+      "created_at": "2026-05-06T09:35:12.875Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "윤승열",
+      "jersey_number": "",
+      "headshot_asset_key": "kbo/players/62770.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Yoon Seung Yeol",
+          "shortName": "Yoon Seung Yeol",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Yoon Seung Yeol",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "윤승열",
+          "fullName": "윤승열",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_d2852f050a9e47dd92b3ce6272845d09",
+      "canonical_id": "pla_d2852f050a9e47dd92b3ce6272845d09",
+      "external_ids": {
+        "portal_player": "63961"
+      },
+      "created_at": "2026-05-05T10:34:20.932Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "윤호솔",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/63961.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Yoon Ho Sol",
+          "shortName": "Yoon Ho Sol",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Yoon Ho Sol",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "윤호솔",
+          "fullName": "윤호솔",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_999c17b9ca2c498dbef54f9e0fc285fd",
+      "canonical_id": "pla_999c17b9ca2c498dbef54f9e0fc285fd",
+      "external_ids": {
+        "portal_player": "66702"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "이동훈",
+      "jersey_number": "",
+      "position": "CF",
+      "headshot_asset_key": "kbo/players/66702.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Si Won",
+          "shortName": "Lee Si Won",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Si Won",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이동훈",
+          "fullName": "이동훈",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_db9c9c9b6bfc49218dbac12a7e173e32",
+      "canonical_id": "pla_db9c9c9b6bfc49218dbac12a7e173e32",
+      "external_ids": {
+        "kbo_league_player": "53795",
+        "portal_player": "53795"
+      },
+      "created_at": "2026-05-05T17:57:00.449Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "이민준",
+      "jersey_number": "",
+      "date_of_birth": "2004-02-02",
+      "headshot_asset_key": "kbo/players/53795.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이민준",
+          "shortName": "이민준",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이민준"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_bc8f0f41218a4e5788c75fe2b62bcc50",
+      "canonical_id": "pla_bc8f0f41218a4e5788c75fe2b62bcc50",
+      "external_ids": {
+        "portal_player": "68706"
+      },
+      "created_at": "2026-05-05T12:30:27.417Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "이성원",
+      "jersey_number": "",
+      "position": "DH",
+      "headshot_asset_key": "kbo/players/68706.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이성원",
+          "shortName": "이성원",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이성원"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_f7a4e0d428c24818b0581a69c3984122",
+      "canonical_id": "pla_f7a4e0d428c24818b0581a69c3984122",
+      "external_ids": {
+        "portal_player": "68797"
+      },
+      "created_at": "2026-05-05T10:55:32.607Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "이승관",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/68797.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이승관",
+          "shortName": "이승관",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이승관"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_91f6d43d2eb04ee99f7c317c48bbaba8",
+      "canonical_id": "pla_91f6d43d2eb04ee99f7c317c48bbaba8",
+      "external_ids": {
+        "portal_player": "73725"
+      },
+      "created_at": "2026-05-05T10:48:56.355Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "이양기",
+      "jersey_number": "",
+      "position": "LF",
+      "headshot_asset_key": "kbo/players/73725.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Yang Ki",
+          "shortName": "Lee Yang Ki",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Yang Ki",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이양기",
+          "fullName": "이양기",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_02c135dd7cdb4b3d9a3afd9c22ed1635",
+      "canonical_id": "pla_02c135dd7cdb4b3d9a3afd9c22ed1635",
+      "external_ids": {
+        "kbo_league_player": "52715",
+        "portal_player": "52715"
+      },
+      "created_at": "2026-05-05T14:03:19.268Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "이재민",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1999-12-27",
+      "headshot_asset_key": "kbo/players/52715.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Jae Min",
+          "shortName": "Lee Jae Min",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Jae Min",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이재민",
+          "fullName": "이재민",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_538a9be55dbc4c129637a43c26f08fd3",
+      "canonical_id": "pla_538a9be55dbc4c129637a43c26f08fd3",
+      "external_ids": {
+        "portal_player": "71260"
+      },
+      "created_at": "2026-05-05T10:44:08.898Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "이재우",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/71260.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Jae Woo",
+          "shortName": "Lee Jae Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Jae Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이재우",
+          "fullName": "이재우",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_04bb9b07f5504d3f9debec15fb6b2e0b",
+      "canonical_id": "pla_04bb9b07f5504d3f9debec15fb6b2e0b",
+      "external_ids": {
+        "kbo_league_player": "60667",
+        "portal_player": "60667"
+      },
+      "created_at": "2026-05-05T11:10:43.509Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "이종환",
+      "jersey_number": "",
+      "position": "DH",
+      "date_of_birth": "1986-05-08",
+      "headshot_asset_key": "kbo/players/60667.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Jong Hwan",
+          "shortName": "Lee Jong Hwan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Jong Hwan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이종환",
+          "fullName": "이종환",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_4113b85b4f6e40a09fc6d2bc5c00fd57",
+      "canonical_id": "pla_4113b85b4f6e40a09fc6d2bc5c00fd57",
+      "external_ids": {
+        "portal_player": "64706"
+      },
+      "created_at": "2026-05-05T10:44:37.609Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "이창열",
+      "jersey_number": "",
+      "position": "2B",
+      "headshot_asset_key": "kbo/players/64706.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Chang Yeol",
+          "shortName": "Lee Chang Yeol",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Chang Yeol",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "이창열",
+          "fullName": "이창열",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_7a9bd0b713dd4fb2a838b8e4f75ac6b2",
+      "canonical_id": "pla_7a9bd0b713dd4fb2a838b8e4f75ac6b2",
+      "external_ids": {
+        "portal_player": "63749"
+      },
+      "created_at": "2026-05-05T11:03:11.366Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "이충호",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/63749.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이충호",
+          "shortName": "이충호",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이충호"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_6bbe8c530a164fb5893d28d164476659",
+      "canonical_id": "pla_6bbe8c530a164fb5893d28d164476659",
+      "external_ids": {
+        "portal_player": "77464"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "임익준",
+      "jersey_number": "",
+      "position": "2B",
+      "headshot_asset_key": "kbo/players/77464.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "임익준",
+          "shortName": "임익준",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "임익준"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_75165a70f0b94189b56c0cfd33e6f53e",
+      "canonical_id": "pla_75165a70f0b94189b56c0cfd33e6f53e",
+      "external_ids": {
+        "portal_player": "62611"
+      },
+      "created_at": "2026-05-05T10:34:54.854Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "임준섭",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/62611.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Im Jun Seob",
+          "shortName": "Im Jun Seob",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Im Jun Seob",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "임준섭",
+          "fullName": "임준섭",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_6966faf33d644c0f8aa617276862969f",
+      "canonical_id": "pla_6966faf33d644c0f8aa617276862969f",
+      "external_ids": {
+        "portal_player": "71347"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "장민석",
+      "jersey_number": "",
+      "position": "LF",
+      "headshot_asset_key": "kbo/players/71347.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jang Min Seok",
+          "shortName": "Jang Min Seok",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jang Min Seok",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "장민석",
+          "fullName": "장민석",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_f76a3d4266c346539f7d62221a247478",
+      "canonical_id": "pla_f76a3d4266c346539f7d62221a247478",
+      "external_ids": {
+        "portal_player": "79764"
+      },
+      "created_at": "2026-05-05T10:34:20.932Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "장민재",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/79764.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jang Min Je",
+          "shortName": "Jang Min Je",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jang Min Je",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "장민재",
+          "fullName": "장민재",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_64b31a15169946449c43c3543d04ef45",
+      "canonical_id": "pla_64b31a15169946449c43c3543d04ef45",
+      "external_ids": {
+        "portal_player": "63700"
+      },
+      "created_at": "2026-05-05T10:33:45.48Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "장운호",
+      "jersey_number": "",
+      "position": "LF",
+      "headshot_asset_key": "kbo/players/63700.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jang Woon Ho",
+          "shortName": "Jang Woon Ho",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jang Woon Ho",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "장운호",
+          "fullName": "장운호",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_e39e9751b1424d44b83a09f5bc79bd62",
+      "canonical_id": "pla_e39e9751b1424d44b83a09f5bc79bd62",
+      "external_ids": {
+        "kbo_league_player": "50706",
+        "portal_player": "50706"
+      },
+      "created_at": "2026-05-05T11:01:15.608Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "장웅정",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1997-04-11",
+      "headshot_asset_key": "kbo/players/50706.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "장웅정",
+          "shortName": "장웅정",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "장웅정"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_91c23ebb9ae740b6a5d69f8fb1fa71f4",
+      "canonical_id": "pla_91c23ebb9ae740b6a5d69f8fb1fa71f4",
+      "external_ids": {
+        "kbo_league_player": "51706",
+        "portal_player": "51706"
+      },
+      "created_at": "2026-05-05T11:16:49.198Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "장지승",
+      "jersey_number": "",
+      "position": "LF",
+      "date_of_birth": "1998-07-04",
+      "headshot_asset_key": "kbo/players/51706.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jang Jee Seung",
+          "shortName": "Jang Jee Seung",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jang Jee Seung",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "장지승",
+          "fullName": "장지승",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_02aa77deb2c14397a12a437c99af227f",
+      "canonical_id": "pla_02aa77deb2c14397a12a437c99af227f",
+      "external_ids": {
+        "portal_player": "66716"
+      },
+      "created_at": "2026-05-05T11:41:07.579Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "정경운",
+      "jersey_number": "",
+      "position": "SS",
+      "headshot_asset_key": "kbo/players/66716.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "정경운",
+          "shortName": "정경운",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "정경운"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_a4afdc935bb44e4cb933b5b83e83bb71",
+      "canonical_id": "pla_a4afdc935bb44e4cb933b5b83e83bb71",
+      "external_ids": {
+        "portal_player": "75808"
+      },
+      "created_at": "2026-05-05T10:49:21.121Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "정근우",
+      "jersey_number": "",
+      "position": "2B",
+      "headshot_asset_key": "kbo/players/75808.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jeong Keun Woo",
+          "shortName": "Jeong Keun Woo",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jeong Keun Woo",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "정근우",
+          "fullName": "정근우",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_06f0255d7bb144848abddb3c332ef0cd",
+      "canonical_id": "pla_06f0255d7bb144848abddb3c332ef0cd",
+      "external_ids": {
+        "portal_player": "78760"
+      },
+      "created_at": "2026-05-06T06:57:50.206Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "정대훈",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/78760.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jung Dae Hoon",
+          "shortName": "Jung Dae Hoon",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jung Dae Hoon",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "정대훈",
+          "fullName": "정대훈",
+          "language": "ko"
+        }
+      },
+      "bats": "R"
+    },
+    {
+      "id": "pla_ed0577849a724a31a9509d353d844e9a",
+      "canonical_id": "pla_ed0577849a724a31a9509d353d844e9a",
+      "external_ids": {
+        "kbo_league_player": "68743",
+        "portal_player": "68743"
+      },
+      "created_at": "2026-05-05T10:33:24.424Z",
+      "updated_at": "2026-12-08T03:26:30.988Z",
+      "full_name": "정은원",
+      "jersey_number": "",
+      "position": "LF",
+      "date_of_birth": "2000-01-17",
+      "headshot_asset_key": "kbo/players/68743.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jung Eun Won",
+          "shortName": "Jung Eun Won",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jung Eun Won",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "정은원",
+          "shortName": "정은원",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "정은원"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_ed43bea19a0443cfbcbb3ba1daf28ddb",
+      "canonical_id": "pla_ed43bea19a0443cfbcbb3ba1daf28ddb",
+      "external_ids": {
+        "portal_player": "74748"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "정재원",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/74748.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Jung Jae Won",
+          "shortName": "Jung Jae Won",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Jung Jae Won",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "정재원",
+          "fullName": "정재원",
+          "language": "ko"
+        }
+      },
+      "bats": "R"
+    },
+    {
+      "id": "pla_8efa0d6b6d464da59d352add403936a0",
+      "canonical_id": "pla_8efa0d6b6d464da59d352add403936a0",
+      "external_ids": {
+        "kbo_league_player": "63792",
+        "portal_player": "63792"
+      },
+      "created_at": "2026-05-05T12:35:37.417Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "조정원",
+      "jersey_number": "",
+      "position": "SS",
+      "date_of_birth": "1990-08-10",
+      "headshot_asset_key": "kbo/players/63792.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "조정원",
+          "shortName": "조정원",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "조정원"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_d755d251739244c69d6d8e8fcf7364f7",
+      "canonical_id": "pla_d755d251739244c69d6d8e8fcf7364f7",
+      "external_ids": {
+        "kbo_league_player": "63730",
+        "portal_player": "63730"
+      },
+      "created_at": "2026-05-06T06:27:07.719Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "조지훈",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1994-04-06",
+      "headshot_asset_key": "kbo/players/63730.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "조지훈",
+          "shortName": "조지훈",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "조지훈"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_39dfb749a7d94940be85a67f09cb0f41",
+      "canonical_id": "pla_39dfb749a7d94940be85a67f09cb0f41",
+      "external_ids": {
+        "portal_player": "69705"
+      },
+      "created_at": "2026-05-05T11:01:15.608Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "조한민",
+      "jersey_number": "",
+      "position": "SS",
+      "headshot_asset_key": "kbo/players/69705.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "조한민",
+          "shortName": "조한민",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "조한민"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_920124548be642d083fd851dcfdf2a73",
+      "canonical_id": "pla_920124548be642d083fd851dcfdf2a73",
+      "external_ids": {
+        "portal_player": "64717"
+      },
+      "created_at": "2026-05-05T10:33:38.57Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "지성준",
+      "jersey_number": "",
+      "position": "C",
+      "headshot_asset_key": "kbo/players/64717.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Ji Si Wan",
+          "shortName": "Ji Si Wan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Ji Si Wan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "지성준",
+          "fullName": "지성준",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_b30bd210dc624237a3c00c09aa63b416",
+      "canonical_id": "pla_b30bd210dc624237a3c00c09aa63b416",
+      "external_ids": {
+        "portal_player": "73602"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "차일목",
+      "jersey_number": "",
+      "position": "C",
+      "headshot_asset_key": "kbo/players/73602.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Cha Il Mok",
+          "shortName": "Cha Il Mok",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Cha Il Mok",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "차일목",
+          "fullName": "차일목",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_08d3d2169d0d4ffca82e8cef59c9d50b",
+      "canonical_id": "pla_08d3d2169d0d4ffca82e8cef59c9d50b",
+      "external_ids": {
+        "kbo_league_player": "64085",
+        "portal_player": "64085"
+      },
+      "created_at": "2026-05-06T09:40:06.527Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "채기영",
+      "jersey_number": "",
+      "position": "RF",
+      "date_of_birth": "1995-09-01",
+      "headshot_asset_key": "kbo/players/64085.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "채기영",
+          "shortName": "채기영",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "채기영"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_bd4644da90ea482ca32c042b068d9430",
+      "canonical_id": "pla_bd4644da90ea482ca32c042b068d9430",
+      "external_ids": {
+        "portal_player": "69748"
+      },
+      "created_at": "2026-05-05T11:25:46.615Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "채드벨",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/69748.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Bell Chadwick",
+          "shortName": "Bell Chadwick",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Bell Chadwick",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "채드벨",
+          "fullName": "채드벨",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "L"
+    },
+    {
+      "id": "pla_47914a1032434387ae710858547b4187",
+      "canonical_id": "pla_47914a1032434387ae710858547b4187",
+      "external_ids": {
+        "portal_player": "74729"
+      },
+      "created_at": "2026-05-05T10:45:40.35Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "최진행",
+      "jersey_number": "",
+      "position": "LF",
+      "headshot_asset_key": "kbo/players/74729.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Choi Jin Hang",
+          "shortName": "Choi Jin Hang",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Choi Jin Hang",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "최진행",
+          "fullName": "최진행",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_56fc7e8a406444f885391590297f4424",
+      "canonical_id": "pla_56fc7e8a406444f885391590297f4424",
+      "external_ids": {
+        "kbo_league_player": "66750",
+        "portal_player": "66750"
+      },
+      "created_at": "2026-05-06T11:04:54.564Z",
+      "updated_at": "2026-12-08T04:45:29.209Z",
+      "full_name": "카스티요",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1989-02-19",
+      "headshot_asset_key": "kbo/players/66750.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Castillo Fabio",
+          "shortName": "Castillo Fabio",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Castillo Fabio",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "카스티요",
+          "fullName": "카스티요",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_38a1ff2c175d46dfa0ef63e8ade24ed1",
+      "canonical_id": "pla_38a1ff2c175d46dfa0ef63e8ade24ed1",
+      "external_ids": {
+        "kbo_league_player": "52720",
+        "portal_player": "52720"
+      },
+      "created_at": "2026-05-05T14:28:30.623Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "페냐",
+      "jersey_number": "",
+      "position": "P",
+      "date_of_birth": "1990-01-25",
+      "headshot_asset_key": "kbo/players/52720.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Pena Felix",
+          "shortName": "Pena Felix",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Pena Felix",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "페냐",
+          "fullName": "페냐",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_0e8e917fa7a047618fc4a7215b15c140",
+      "canonical_id": "pla_0e8e917fa7a047618fc4a7215b15c140",
+      "external_ids": {
+        "kbo_league_player": "51714",
+        "portal_player": "51714"
+      },
+      "created_at": "2026-05-05T11:27:07.641Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "페레즈",
+      "jersey_number": "",
+      "position": "1B",
+      "date_of_birth": "1991-03-26",
+      "headshot_asset_key": "kbo/players/51714.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Perez Hernan",
+          "shortName": "Perez Hernan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Perez Hernan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "페레즈",
+          "fullName": "페레즈",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_7181f28c2ecd479d827ecdb1307f7894",
+      "canonical_id": "pla_7181f28c2ecd479d827ecdb1307f7894",
+      "external_ids": {
+        "kbo_league_player": "55734",
+        "portal_player": "55734"
+      },
+      "created_at": "2026-05-05T07:53:18.745Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "플로리얼",
+      "jersey_number": "",
+      "position": "CF",
+      "date_of_birth": "1997-11-25",
+      "headshot_asset_key": "kbo/players/55734.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Florial Estevan",
+          "shortName": "Florial Estevan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Florial Estevan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "플로리얼",
+          "fullName": "플로리얼",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_92d3bac2a72f4baba45ea3b7da8aa6fc",
+      "canonical_id": "pla_92d3bac2a72f4baba45ea3b7da8aa6fc",
+      "external_ids": {
+        "portal_player": "77243"
+      },
+      "created_at": "2026-05-05T10:41:37.417Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "허도환",
+      "jersey_number": "",
+      "position": "C",
+      "headshot_asset_key": "kbo/players/77243.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Hur Do Hwan",
+          "shortName": "Hur Do Hwan",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Hur Do Hwan",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "허도환",
+          "fullName": "허도환",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_df435d0798354ed0ab74ecd7dcbb5007",
+      "canonical_id": "pla_df435d0798354ed0ab74ecd7dcbb5007",
+      "external_ids": {
+        "portal_player": "68730"
+      },
+      "created_at": "2026-05-05T11:23:10.438Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "호잉",
+      "jersey_number": "",
+      "position": "RF",
+      "headshot_asset_key": "kbo/players/68730.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Hoying Jared",
+          "shortName": "Hoying Jared",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Hoying Jared",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "호잉",
+          "fullName": "호잉",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    },
+    {
+      "id": "pla_296250e66e084af4928bcb339c83c29a",
+      "canonical_id": "pla_296250e66e084af4928bcb339c83c29a",
+      "external_ids": {
+        "portal_player": "76404"
+      },
+      "created_at": "2026-05-06T06:27:17.855Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "황선일",
+      "jersey_number": "",
+      "position": "RF",
+      "headshot_asset_key": "kbo/players/76404.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "황선일",
+          "shortName": "황선일",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "황선일"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_127bf207ce57482486a3ec0754c1e978",
+      "canonical_id": "pla_127bf207ce57482486a3ec0754c1e978",
+      "external_ids": {
+        "portal_player": "64760"
+      },
+      "created_at": "2026-05-05T11:27:07.641Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "황영국",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/64760.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Hwang Young Kuk",
+          "shortName": "Hwang Young Kuk",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Hwang Young Kuk",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "황영국",
+          "fullName": "황영국",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_441fdc0b88894a398b7a257016065dda",
+      "canonical_id": "pla_441fdc0b88894a398b7a257016065dda",
+      "external_ids": {
+        "portal_player": "79758"
+      },
+      "created_at": "2026-05-06T06:27:52.965Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "황재규",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/79758.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Hwang Jae Gyu",
+          "shortName": "Hwang Jae Gyu",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Hwang Jae Gyu",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "황재규",
+          "fullName": "황재규",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_2bad0138997342d589319b601b834226",
+      "canonical_id": "pla_2bad0138997342d589319b601b834226",
+      "external_ids": {
+        "portal_player": "68742"
+      },
+      "created_at": "2026-05-05T12:36:12.097Z",
+      "updated_at": "2026-11-19T07:24:39.961Z",
+      "full_name": "휠러",
+      "jersey_number": "",
+      "position": "P",
+      "headshot_asset_key": "kbo/players/68742.png",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Wheeler Jason",
+          "shortName": "Wheeler Jason",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Wheeler Jason",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "휠러",
+          "fullName": "휠러",
+          "language": "ko"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_e6bcb36ec26d44bcb6ebc65dff290084",
+      "canonical_id": "pla_e6bcb36ec26d44bcb6ebc65dff290084",
+      "external_ids": {
+        "kbo_league_player": "51725",
+        "portal_player": "51725"
+      },
+      "created_at": "2026-05-05T10:33:24.424Z",
+      "updated_at": "2026-12-03T02:13:41.821Z",
+      "full_name": "힐리",
+      "jersey_number": "",
+      "position": "1B",
+      "date_of_birth": "1992-01-10",
+      "headshot_asset_key": "kbo/players/51725.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Healy Ryon",
+          "shortName": "Healy Ryon",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Healy Ryon",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "displayName": "힐리",
+          "fullName": "힐리",
+          "language": "ko"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_edeeba52f9f240e8b0a8a37fc7cb86ee",
+      "canonical_id": "pla_edeeba52f9f240e8b0a8a37fc7cb86ee",
+      "external_ids": {
+        "kbo_league_player": "56703",
+        "portal_player": "56703"
+      },
+      "created_at": "2026-05-05T05:09:50.351Z",
+      "updated_at": "2026-11-19T15:25:36.508Z",
+      "full_name": "여현승",
+      "jersey_number": "03",
+      "position": "P",
+      "date_of_birth": "2006-02-20",
+      "headshot_asset_key": "kbo/players/56703.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "여현승",
+          "shortName": "여현승",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "여현승"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_6b460dae66a14cbf95d1e53d3ed21d20",
+      "canonical_id": "pla_6b460dae66a14cbf95d1e53d3ed21d20",
+      "external_ids": {
+        "kbo_league_player": "56707",
+        "portal_player": "56707"
+      },
+      "created_at": "2026-05-05T05:09:54.704Z",
+      "updated_at": "2026-11-19T15:25:36.508Z",
+      "full_name": "황희성",
+      "jersey_number": "07",
+      "position": "P",
+      "date_of_birth": "2007-02-05",
+      "headshot_asset_key": "kbo/players/56707.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "황희성",
+          "shortName": "황희성",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "황희성"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_2c83bd45757a48fc8dbf3a7b488e477f",
+      "canonical_id": "pla_2c83bd45757a48fc8dbf3a7b488e477f",
+      "external_ids": {
+        "kbo_league_player": "56708",
+        "portal_player": "56708"
+      },
+      "created_at": "2026-05-05T05:09:55.6Z",
+      "updated_at": "2026-12-08T03:26:30.988Z",
+      "full_name": "이도훈",
+      "jersey_number": "08",
+      "position": "CF",
+      "date_of_birth": "2003-08-27",
+      "headshot_asset_key": "kbo/players/56708.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Do Hun",
+          "shortName": "Lee Do Hun",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Do Hun",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "이도훈",
+          "shortName": "이도훈",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이도훈"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_4281c85053454f17883d840af5aeddb6",
+      "canonical_id": "pla_4281c85053454f17883d840af5aeddb6",
+      "external_ids": {
+        "kbo_league_player": "52701",
+        "portal_player": "52701"
+      },
+      "created_at": "2026-05-04T11:29:33.511Z",
+      "updated_at": "2026-12-08T03:26:30.988Z",
+      "full_name": "문동주",
+      "jersey_number": "1",
+      "position": "P",
+      "date_of_birth": "2003-12-23",
+      "headshot_asset_key": "kbo/players/52701.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Moon Dong Ju",
+          "shortName": "Moon Dong Ju",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Moon Dong Ju",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "문동주",
+          "shortName": "문동주",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "문동주"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_097303044f4b4da688008756d0a385ca",
+      "canonical_id": "pla_097303044f4b4da688008756d0a385ca",
+      "external_ids": {
+        "kbo_league_player": "66657",
+        "portal_player": "66657"
+      },
+      "created_at": "2026-05-04T11:28:43.501Z",
+      "updated_at": "2026-12-08T03:26:30.988Z",
+      "full_name": "이진영",
+      "jersey_number": "10",
+      "position": "RF",
+      "date_of_birth": "1997-07-21",
+      "headshot_asset_key": "kbo/players/66657.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Lee Jin Young",
+          "shortName": "Lee Jin Young",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Lee Jin Young",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "이진영",
+          "shortName": "이진영",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이진영"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_53eaaf3f11034b208f97745a6310f9f9",
+      "canonical_id": "pla_53eaaf3f11034b208f97745a6310f9f9",
+      "external_ids": {
+        "kbo_league_player": "54703",
+        "portal_player": "54703"
+      },
+      "created_at": "2026-05-05T04:57:01.801Z",
+      "updated_at": "2026-11-19T15:25:36.508Z",
+      "full_name": "이기창",
+      "jersey_number": "100",
+      "position": "P",
+      "date_of_birth": "2005-04-21",
+      "headshot_asset_key": "kbo/players/54703.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이기창",
+          "shortName": "이기창",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이기창"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_94a46bf05bd94efcb0903087d1e36f69",
+      "canonical_id": "pla_94a46bf05bd94efcb0903087d1e36f69",
+      "external_ids": {
+        "kbo_league_player": "52702",
+        "portal_player": "52702"
+      },
+      "created_at": "2026-05-05T04:54:30.651Z",
+      "updated_at": "2026-11-19T15:25:36.508Z",
+      "full_name": "양경모",
+      "jersey_number": "103",
+      "position": "P",
+      "date_of_birth": "2003-03-24",
+      "headshot_asset_key": "kbo/players/52702.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "양경모",
+          "shortName": "양경모",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "양경모"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_1661f5509bab4fa29af82e71a8ce0f8a",
+      "canonical_id": "pla_1661f5509bab4fa29af82e71a8ce0f8a",
+      "external_ids": {
+        "kbo_league_player": "55704",
+        "portal_player": "55704"
+      },
+      "created_at": "2026-05-05T05:07:10.386Z",
+      "updated_at": "2026-11-19T15:25:36.508Z",
+      "full_name": "이동영",
+      "jersey_number": "104",
+      "position": "P",
+      "date_of_birth": "2006-04-09",
+      "headshot_asset_key": "kbo/players/55704.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "이동영",
+          "shortName": "이동영",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "이동영"
+        }
+      },
+      "bats": "L",
+      "throws": "L"
+    },
+    {
+      "id": "pla_ff67a8e65d4e410b90631e7dd245946c",
+      "canonical_id": "pla_ff67a8e65d4e410b90631e7dd245946c",
+      "external_ids": {
+        "kbo_league_player": "55708",
+        "portal_player": "55708"
+      },
+      "created_at": "2026-05-05T05:07:13.596Z",
+      "updated_at": "2026-11-19T15:25:36.508Z",
+      "full_name": "엄요셉",
+      "jersey_number": "108",
+      "position": "P",
+      "date_of_birth": "2006-05-29",
+      "headshot_asset_key": "kbo/players/55708.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "엄요셉",
+          "shortName": "엄요셉",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "엄요셉"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_0465d6568b9c41d2a8df1687e1a75a17",
+      "canonical_id": "pla_0465d6568b9c41d2a8df1687e1a75a17",
+      "external_ids": {
+        "kbo_league_player": "65056",
+        "portal_player": "65056"
+      },
+      "created_at": "2026-05-04T11:42:48.076Z",
+      "updated_at": "2026-12-07T19:21:29.086Z",
+      "full_name": "엄상백",
+      "jersey_number": "11",
+      "position": "P",
+      "date_of_birth": "1996-10-04",
+      "headshot_asset_key": "kbo/players/65056.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Um Sang Back",
+          "shortName": "Um Sang Back",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Um Sang Back",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "엄상백",
+          "shortName": "엄상백",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "엄상백"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_20377ddfdd33430ab8008f72e9049f5d",
+      "canonical_id": "pla_20377ddfdd33430ab8008f72e9049f5d",
+      "external_ids": {
+        "kbo_league_player": "55711",
+        "portal_player": "55711"
+      },
+      "created_at": "2026-05-05T05:07:14.772Z",
+      "updated_at": "2026-11-19T15:25:36.508Z",
+      "full_name": "박부성",
+      "jersey_number": "111",
+      "position": "P",
+      "date_of_birth": "2000-01-17",
+      "headshot_asset_key": "kbo/players/55711.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "박부성",
+          "shortName": "박부성",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "박부성"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_46404c150ea84ecbba8a9de750848162",
+      "canonical_id": "pla_46404c150ea84ecbba8a9de750848162",
+      "external_ids": {
+        "kbo_league_player": "52703",
+        "portal_player": "52703"
+      },
+      "created_at": "2026-05-05T04:54:30.626Z",
+      "updated_at": "2026-11-30T07:46:45.758Z",
+      "full_name": "김겸재",
+      "jersey_number": "116",
+      "position": "P",
+      "date_of_birth": "1998-12-10",
+      "headshot_asset_key": "kbo/players/52703.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "en": {
+          "language": "en",
+          "fullName": "Kim Gyeom Jae",
+          "shortName": "Kim Gyeom Jae",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "Kim Gyeom Jae",
+          "romanized": false,
+          "nameSource": "kbo_league_player"
+        },
+        "ko": {
+          "language": "ko",
+          "fullName": "김겸재",
+          "shortName": "김겸재",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "김겸재"
+        }
+      },
+      "bats": "R",
+      "throws": "R"
+    },
+    {
+      "id": "pla_b0acbf8a4e484b7ea565d12c94527ff1",
+      "canonical_id": "pla_b0acbf8a4e484b7ea565d12c94527ff1",
+      "external_ids": {
+        "kbo_league_player": "51767",
+        "portal_player": "51767"
+      },
+      "created_at": "2026-05-05T04:53:24.679Z",
+      "updated_at": "2026-11-15T21:08:40.771Z",
+      "full_name": "송호정",
+      "jersey_number": "120",
+      "position": "SS",
+      "date_of_birth": "2002-03-10",
+      "headshot_asset_key": "kbo/players/51767.jpg",
+      "current_team_id": "tea_fc59a44082f8406098f6f70002220705",
+      "active": true,
+      "localized_names": {
+        "ko": {
+          "language": "ko",
+          "fullName": "송호정",
+          "shortName": "송호정",
+          "givenName": null,
+          "familyName": null,
+          "displayName": "송호정"
+        }
+      },
+      "bats": "L",
+      "throws": "R"
+    }
+  ],
+  "_meta": {
+    "request_id": "req_01M9A1SSE70HTGBTNKCY82ERNM",
+    "served_from": "live",
+    "cache_ttl_seconds": 300
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "data": {
+    "items": [
+      {
+        "id": "tea_419a91c0bcbc40f79233dee3bb5f8744",
+        "canonical_id": "tea_419a91c0bcbc40f79233dee3bb5f8744",
+        "external_ids": {
+          "portal_schedule": "LT"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "LOT",
+        "name": "Lotte Giants",
+        "team_name": "Lotte",
+        "korean_name": "롯데",
+        "korean_full_name": "롯데 자이언츠",
+        "logo_asset_key": "kbo/teams/LT.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/LT.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "Lotte Giants",
+            "shortName": "Lotte",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "Lotte Giants"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "롯데 자이언츠",
+            "shortName": "롯데",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "롯데"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/LT.png"
+      },
+      {
+        "id": "tea_59a4559647ea46d3a499977f884f8775",
+        "canonical_id": "tea_59a4559647ea46d3a499977f884f8775",
+        "external_ids": {
+          "portal_schedule": "WO"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "KIW",
+        "name": "Kiwoom Heroes",
+        "team_name": "Kiwoom",
+        "korean_name": "키움",
+        "korean_full_name": "키움 히어로즈",
+        "logo_asset_key": "kbo/teams/WO.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/WO.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "Kiwoom Heroes",
+            "shortName": "Kiwoom",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "Kiwoom Heroes"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "키움 히어로즈",
+            "shortName": "키움",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "키움"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/WO.png"
+      },
+      {
+        "id": "tea_6f805328da814684af36b4c5d440b8b9",
+        "canonical_id": "tea_6f805328da814684af36b4c5d440b8b9",
+        "external_ids": {
+          "portal_schedule": "KI"
+        },
+        "created_at": "2026-05-06T13:38:23.298Z",
+        "updated_at": "2026-11-16T10:24:15.425Z",
+        "korean_name": "KIA",
+        "logo_asset_key": "kbo/teams/KI.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/HT.png",
+        "localized_names": {
+          "ko": {
+            "language": "ko",
+            "fullName": null,
+            "shortName": "KIA",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "KIA"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/KI.png"
+      },
+      {
+        "id": "tea_735f844bb9e44ac0a5b53952b1cb14f1",
+        "canonical_id": "tea_735f844bb9e44ac0a5b53952b1cb14f1",
+        "external_ids": {
+          "portal_schedule": "KT"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "KTW",
+        "name": "KT Wiz",
+        "team_name": "KT",
+        "korean_name": "KT",
+        "korean_full_name": "KT 위즈",
+        "logo_asset_key": "kbo/teams/KT.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/KT.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "KT Wiz",
+            "shortName": "KT",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "KT Wiz"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "KT 위즈",
+            "shortName": "KT",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "KT"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/KT.png"
+      },
+      {
+        "id": "tea_738994416bb34f60b2f85deafe3cc3b9",
+        "canonical_id": "tea_738994416bb34f60b2f85deafe3cc3b9",
+        "external_ids": {
+          "portal_schedule": "EA"
+        },
+        "created_at": "2026-05-05T09:24:08.745Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "DRM",
+        "name": "Dream All-Stars",
+        "team_name": "Dream",
+        "korean_name": "드림",
+        "korean_full_name": "드림 올스타",
+        "logo_asset_key": "kbo/teams/EA.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/EA.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "Dream All-Stars",
+            "shortName": "Dream",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "Dream All-Stars"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "드림 올스타",
+            "shortName": "드림",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "드림"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/EA.png"
+      },
+      {
+        "id": "tea_9889147208754b9db993ae72f61587ce",
+        "canonical_id": "tea_9889147208754b9db993ae72f61587ce",
+        "external_ids": {
+          "portal_schedule": "NC"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "NCD",
+        "name": "NC Dinos",
+        "team_name": "NC",
+        "korean_name": "NC",
+        "korean_full_name": "NC 다이노스",
+        "logo_asset_key": "kbo/teams/NC.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/NC.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "NC Dinos",
+            "shortName": "NC",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "NC Dinos"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "NC 다이노스",
+            "shortName": "NC",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "NC"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/NC.png"
+      },
+      {
+        "id": "tea_a5fef55b125847bba2830f934499a113",
+        "canonical_id": "tea_a5fef55b125847bba2830f934499a113",
+        "external_ids": {
+          "portal_schedule": "HT"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "KIA",
+        "name": "KIA Tigers",
+        "team_name": "KIA",
+        "korean_name": "KIA",
+        "korean_full_name": "KIA 타이거즈",
+        "logo_asset_key": "kbo/teams/HT.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/HT.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "KIA Tigers",
+            "shortName": "KIA",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "KIA Tigers"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "KIA 타이거즈",
+            "shortName": "KIA",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "KIA"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/HT.png"
+      },
+      {
+        "id": "tea_d71e246c551f42ffbbc16e2005c5eb1a",
+        "canonical_id": "tea_d71e246c551f42ffbbc16e2005c5eb1a",
+        "external_ids": {
+          "portal_schedule": "WE"
+        },
+        "created_at": "2026-05-05T09:24:08.745Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "NAN",
+        "name": "Nanum All-Stars",
+        "team_name": "Nanum",
+        "korean_name": "나눔",
+        "korean_full_name": "나눔 올스타",
+        "logo_asset_key": "kbo/teams/WE.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/WE.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "Nanum All-Stars",
+            "shortName": "Nanum",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "Nanum All-Stars"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "나눔 올스타",
+            "shortName": "나눔",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "나눔"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/WE.png"
+      },
+      {
+        "id": "tea_dddfa8f6650344b78ecd63c59cadbb00",
+        "canonical_id": "tea_dddfa8f6650344b78ecd63c59cadbb00",
+        "external_ids": {
+          "portal_schedule": "SS"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "SAM",
+        "name": "Samsung Lions",
+        "team_name": "Samsung",
+        "korean_name": "삼성",
+        "korean_full_name": "삼성 라이온즈",
+        "logo_asset_key": "kbo/teams/SS.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/SS.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "Samsung Lions",
+            "shortName": "Samsung",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "Samsung Lions"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "삼성 라이온즈",
+            "shortName": "삼성",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "삼성"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/SS.png"
+      },
+      {
+        "id": "tea_df686744769b420fb8d03530f74c01f9",
+        "canonical_id": "tea_df686744769b420fb8d03530f74c01f9",
+        "external_ids": {
+          "portal_schedule": "OB"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "DOO",
+        "name": "Doosan Bears",
+        "team_name": "Doosan",
+        "korean_name": "두산",
+        "korean_full_name": "두산 베어스",
+        "logo_asset_key": "kbo/teams/OB.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/OB.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "Doosan Bears",
+            "shortName": "Doosan",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "Doosan Bears"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "두산 베어스",
+            "shortName": "두산",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "두산"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/OB.png"
+      },
+      {
+        "id": "tea_df8601291c714481827bb7bb2c0ed27b",
+        "canonical_id": "tea_df8601291c714481827bb7bb2c0ed27b",
+        "external_ids": {
+          "portal_schedule": "SK"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "SSG",
+        "name": "SSG Landers",
+        "team_name": "SSG",
+        "korean_name": "SSG",
+        "korean_full_name": "SSG 랜더스",
+        "logo_asset_key": "kbo/teams/SK.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/SK.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "SSG Landers",
+            "shortName": "SSG",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "SSG Landers"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "SSG 랜더스",
+            "shortName": "SSG",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "SSG"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/SK.png"
+      },
+      {
+        "id": "tea_f2e9e930ee884319b7b6a69287726d43",
+        "canonical_id": "tea_f2e9e930ee884319b7b6a69287726d43",
+        "external_ids": {
+          "portal_schedule": "LG"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "LGT",
+        "name": "LG Twins",
+        "team_name": "LG",
+        "korean_name": "LG",
+        "korean_full_name": "LG 트윈스",
+        "logo_asset_key": "kbo/teams/LG.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/LG.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "LG Twins",
+            "shortName": "LG",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "LG Twins"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "LG 트윈스",
+            "shortName": "LG",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "LG"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/LG.png"
+      },
+      {
+        "id": "tea_fc59a44082f8406098f6f70002220705",
+        "canonical_id": "tea_fc59a44082f8406098f6f70002220705",
+        "external_ids": {
+          "portal_schedule": "HH"
+        },
+        "created_at": "2026-05-04T11:07:21.904Z",
+        "updated_at": "2026-11-11T11:22:22.551Z",
+        "abbreviation": "HAN",
+        "name": "Hanwha Eagles",
+        "team_name": "Hanwha",
+        "korean_name": "한화",
+        "korean_full_name": "한화 이글스",
+        "logo_asset_key": "kbo/teams/HH.png",
+        "official_logo_url": "https://sports-phinf.pstatic.net/team/kbo/default/HH.png",
+        "localized_names": {
+          "en": {
+            "language": "en",
+            "fullName": "Hanwha Eagles",
+            "shortName": "Hanwha",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "Hanwha Eagles"
+          },
+          "ko": {
+            "language": "ko",
+            "fullName": "한화 이글스",
+            "shortName": "한화",
+            "givenName": null,
+            "familyName": null,
+            "displayName": "한화"
+          }
+        },
+        "logo_url": "https://assets.sportquanta.com/kbo/teams/HH.png"
+      }
+    ]
+  },
+  "_meta": {
+    "request_id": "req_01M9A170NZ1PTVC9P6AR3JJCKH",
+    "served_from": "live",
+    "cache_ttl_seconds": 300
+  }
+}

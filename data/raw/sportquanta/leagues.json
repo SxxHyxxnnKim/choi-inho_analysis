@@ -1,0 +1,638 @@
+{
+  "data": [
+    {
+      "id": "mlb",
+      "display_name": "Major League Baseball",
+      "sport": "baseball",
+      "region": "USA"
+    },
+    {
+      "id": "kbo",
+      "display_name": "KBO League",
+      "sport": "baseball",
+      "region": "Korea"
+    },
+    {
+      "id": "npb",
+      "display_name": "Nippon Professional Baseball",
+      "sport": "baseball",
+      "region": "Japan"
+    },
+    {
+      "id": "nba",
+      "display_name": "National Basketball Association",
+      "sport": "basketball",
+      "region": "USA"
+    },
+    {
+      "id": "kbl",
+      "display_name": "Korean Basketball League",
+      "sport": "basketball",
+      "region": "Korea"
+    },
+    {
+      "id": "epl",
+      "display_name": "Premier League",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "laliga",
+      "display_name": "LaLiga",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "bundesliga",
+      "display_name": "Bundesliga",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "seriea",
+      "display_name": "Serie A",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "ligue1",
+      "display_name": "Ligue 1",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "eredivisie",
+      "display_name": "Eredivisie",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "ligaportugal",
+      "display_name": "Liga Portugal",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "championship",
+      "display_name": "EFL Championship",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "superettan",
+      "display_name": "Superettan",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "laliga2",
+      "display_name": "LaLiga 2",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "bundesliga2",
+      "display_name": "Bundesliga 2",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "serieb",
+      "display_name": "Serie B",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "ligue2",
+      "display_name": "Ligue 2",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "eerstedivisie",
+      "display_name": "Eerste Divisie",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "ligaportugal2",
+      "display_name": "Liga Portugal 2",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "ucl",
+      "display_name": "UEFA Champions League",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "uel",
+      "display_name": "UEFA Europa League",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "uecl",
+      "display_name": "UEFA Conference League",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "facup",
+      "display_name": "FA Cup",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "copadelrey",
+      "display_name": "Copa del Rey",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "dfbpokal",
+      "display_name": "DFB-Pokal",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "coppaitalia",
+      "display_name": "Coppa Italia",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "coupedefrance",
+      "display_name": "Coupe de France",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "knvbbeker",
+      "display_name": "KNVB Beker",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "tacaportugal",
+      "display_name": "Taça de Portugal",
+      "sport": "soccer",
+      "region": "Europe"
+    },
+    {
+      "id": "koreanfacup",
+      "display_name": "Korean FA Cup",
+      "sport": "soccer",
+      "region": "Asia"
+    },
+    {
+      "id": "usopencup",
+      "display_name": "US Open Cup",
+      "sport": "soccer",
+      "region": "Americas"
+    },
+    {
+      "id": "kleague1",
+      "display_name": "K League 1",
+      "sport": "soccer",
+      "region": "Asia"
+    },
+    {
+      "id": "kleague2",
+      "display_name": "K League 2",
+      "sport": "soccer",
+      "region": "Asia"
+    },
+    {
+      "id": "jleague1",
+      "display_name": "J1 League",
+      "sport": "soccer",
+      "region": "Asia"
+    },
+    {
+      "id": "jleague2",
+      "display_name": "J2 League",
+      "sport": "soccer",
+      "region": "Asia"
+    },
+    {
+      "id": "mls",
+      "display_name": "Major League Soccer",
+      "sport": "soccer",
+      "region": "Americas"
+    },
+    {
+      "id": "uslchampionship",
+      "display_name": "USL Championship",
+      "sport": "soccer",
+      "region": "Americas"
+    },
+    {
+      "id": "worldcup",
+      "display_name": "FIFA World Cup",
+      "sport": "soccer",
+      "region": "International"
+    },
+    {
+      "id": "euro",
+      "display_name": "UEFA Euro",
+      "sport": "soccer",
+      "region": "International"
+    },
+    {
+      "id": "copaamerica",
+      "display_name": "Copa América",
+      "sport": "soccer",
+      "region": "International"
+    },
+    {
+      "id": "goldcup",
+      "display_name": "CONCACAF Gold Cup",
+      "sport": "soccer",
+      "region": "International"
+    },
+    {
+      "id": "asiancup",
+      "display_name": "AFC Asian Cup",
+      "sport": "soccer",
+      "region": "International"
+    },
+    {
+      "id": "emperorscup",
+      "display_name": "Emperor's Cup",
+      "sport": "soccer",
+      "region": "Asia"
+    },
+    {
+      "id": "nfl",
+      "display_name": "National Football League",
+      "sport": "football",
+      "region": "USA"
+    },
+    {
+      "id": "nhl",
+      "display_name": "National Hockey League",
+      "sport": "hockey",
+      "region": "USA"
+    },
+    {
+      "id": "austriabundesliga",
+      "display_name": "Austrian Bundesliga",
+      "sport": "soccer"
+    },
+    {
+      "id": "belgiumproleague",
+      "display_name": "Belgian Pro League",
+      "sport": "soccer"
+    },
+    {
+      "id": "csl",
+      "display_name": "Chinese Super League",
+      "sport": "soccer"
+    },
+    {
+      "id": "euroqualifiers",
+      "display_name": "UEFA European Championship Qualifiers",
+      "sport": "soccer"
+    },
+    {
+      "id": "qatarstarsleague",
+      "display_name": "Qatar Stars League",
+      "sport": "soccer"
+    },
+    {
+      "id": "acl2",
+      "display_name": "AFC Champions League Two",
+      "sport": "soccer"
+    },
+    {
+      "id": "womensolympicqualifiersafc",
+      "display_name": "AFC Women's Olympic Qualifying Tournament",
+      "sport": "soccer"
+    },
+    {
+      "id": "saffchampionship",
+      "display_name": "SAFF Championship",
+      "sport": "soccer"
+    },
+    {
+      "id": "gulfcup",
+      "display_name": "Arabian Gulf Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "aseanchampionship",
+      "display_name": "ASEAN Championship",
+      "sport": "soccer"
+    },
+    {
+      "id": "afcu23",
+      "display_name": "AFC U23 Asian Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "afcu20",
+      "display_name": "AFC U20 Asian Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "aclelite",
+      "display_name": "AFC Champions League Elite",
+      "sport": "soccer"
+    },
+    {
+      "id": "australiacup",
+      "display_name": "Australia Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "aleague",
+      "display_name": "A-League Men",
+      "sport": "soccer"
+    },
+    {
+      "id": "afcon",
+      "display_name": "Africa Cup of Nations",
+      "sport": "soccer"
+    },
+    {
+      "id": "afconqualifiers",
+      "display_name": "Africa Cup of Nations Qualifiers",
+      "sport": "soccer"
+    },
+    {
+      "id": "argentinaprimera",
+      "display_name": "Argentine Primera Division",
+      "sport": "soccer"
+    },
+    {
+      "id": "brazilseriea",
+      "display_name": "Brazil Serie A",
+      "sport": "soccer"
+    },
+    {
+      "id": "czechfirstleague",
+      "display_name": "Czech First League",
+      "sport": "soccer"
+    },
+    {
+      "id": "denmarksuperliga",
+      "display_name": "Danish Superliga",
+      "sport": "soccer"
+    },
+    {
+      "id": "wcqualifiersuefa",
+      "display_name": "FIFA World Cup Qualifiers UEFA",
+      "sport": "soccer"
+    },
+    {
+      "id": "uefasupercup",
+      "display_name": "UEFA Super Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "uefanationsleague",
+      "display_name": "UEFA Nations League",
+      "sport": "soccer"
+    },
+    {
+      "id": "eflcup",
+      "display_name": "EFL Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "communityshield",
+      "display_name": "FA Community Shield",
+      "sport": "soccer"
+    },
+    {
+      "id": "germanysupercup",
+      "display_name": "German Super Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "greecesuperleague",
+      "display_name": "Greek Super League",
+      "sport": "soccer"
+    },
+    {
+      "id": "indiansuperleague",
+      "display_name": "Indian Super League",
+      "sport": "soccer"
+    },
+    {
+      "id": "italysupercup",
+      "display_name": "Italian Super Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "francesupercup",
+      "display_name": "Trophée des Champions",
+      "sport": "soccer"
+    },
+    {
+      "id": "japansupercup",
+      "display_name": "Japanese Super Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "ligamx",
+      "display_name": "Liga MX",
+      "sport": "soccer"
+    },
+    {
+      "id": "netherlandssupercup",
+      "display_name": "Johan Cruyff Shield",
+      "sport": "soccer"
+    },
+    {
+      "id": "leaguescup",
+      "display_name": "Leagues Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "wcqualifiersconcacaf",
+      "display_name": "FIFA World Cup Qualifiers CONCACAF",
+      "sport": "soccer"
+    },
+    {
+      "id": "concacafnationsleague",
+      "display_name": "CONCACAF Nations League",
+      "sport": "soccer"
+    },
+    {
+      "id": "concacafchampionscup",
+      "display_name": "CONCACAF Champions Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "campeonescup",
+      "display_name": "Campeones Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "turkeysuperlig",
+      "display_name": "Turkish Super Lig",
+      "sport": "soccer"
+    },
+    {
+      "id": "ukrainepremierleague",
+      "display_name": "Ukrainian Premier League",
+      "sport": "soccer"
+    },
+    {
+      "id": "ukrainiancup",
+      "display_name": "Ukrainian Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "russiapremierleague",
+      "display_name": "Russian Premier League",
+      "sport": "soccer"
+    },
+    {
+      "id": "swisssuperleague",
+      "display_name": "Swiss Super League",
+      "sport": "soccer"
+    },
+    {
+      "id": "spainsupercup",
+      "display_name": "Spanish Super Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "serbiasuperliga",
+      "display_name": "Serbian SuperLiga",
+      "sport": "soccer"
+    },
+    {
+      "id": "saudiproleague",
+      "display_name": "Saudi Pro League",
+      "sport": "soccer"
+    },
+    {
+      "id": "scottishpremiership",
+      "display_name": "Scottish Premiership",
+      "sport": "soccer"
+    },
+    {
+      "id": "wcqualifiersconmebol",
+      "display_name": "FIFA World Cup Qualifiers CONMEBOL",
+      "sport": "soccer"
+    },
+    {
+      "id": "libertadores",
+      "display_name": "Copa Libertadores",
+      "sport": "soccer"
+    },
+    {
+      "id": "sudamericana",
+      "display_name": "Copa Sudamericana",
+      "sport": "soccer"
+    },
+    {
+      "id": "womenswcintercontinentalplayoffs",
+      "display_name": "FIFA Women's World Cup Intercontinental Playoffs",
+      "sport": "soccer"
+    },
+    {
+      "id": "emiratescup",
+      "display_name": "Emirates Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "finalissima",
+      "display_name": "Finalissima",
+      "sport": "soccer"
+    },
+    {
+      "id": "u20worldcup",
+      "display_name": "FIFA U20 World Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "clubworldcup",
+      "display_name": "FIFA Club World Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "arabcup",
+      "display_name": "FIFA Arab Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "wcqualifiersafc",
+      "display_name": "FIFA World Cup Qualifiers AFC",
+      "sport": "soccer"
+    },
+    {
+      "id": "jleaguecup",
+      "display_name": "J.League Cup",
+      "sport": "soccer"
+    },
+    {
+      "id": "indonesialiga1",
+      "display_name": "Indonesia Liga 1",
+      "sport": "soccer"
+    },
+    {
+      "id": "internationalfriendlies",
+      "display_name": "International Friendlies",
+      "sport": "soccer"
+    },
+    {
+      "id": "asiangames",
+      "display_name": "Asian Games Men's Football",
+      "sport": "soccer"
+    },
+    {
+      "id": "olympicgames",
+      "display_name": "Olympic Games Men's Football",
+      "sport": "soccer"
+    },
+    {
+      "id": "vleague1",
+      "display_name": "Vietnam V.League 1",
+      "sport": "soccer"
+    },
+    {
+      "id": "eliteserien",
+      "display_name": "Norwegian Eliteserien",
+      "sport": "soccer"
+    },
+    {
+      "id": "wkbl",
+      "display_name": "WKBL",
+      "sport": "basketball",
+      "region": "Korea"
+    },
+    {
+      "id": "vleaguemen",
+      "display_name": "Korean V-League Men",
+      "sport": "volleyball",
+      "region": "Korea"
+    },
+    {
+      "id": "vleaguewomen",
+      "display_name": "Korean V-League Women",
+      "sport": "volleyball",
+      "region": "Korea"
+    },
+    {
+      "id": "kovocupmen",
+      "display_name": "KOVO Cup Men",
+      "sport": "volleyball",
+      "region": "Korea"
+    },
+    {
+      "id": "kovocupwomen",
+      "display_name": "KOVO Cup Women",
+      "sport": "volleyball",
+      "region": "Korea"
+    }
+  ],
+  "_meta": {
+    "request_id": "req_01M9A1096GQRTNGYX41H1QSWTZ"
+  }
+}
