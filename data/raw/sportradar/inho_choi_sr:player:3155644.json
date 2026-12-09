@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-08T07:00:37+00:00",
+  "player": {
+    "id": "sr:player:3155644",
+    "name": "In-ho, Choi",
+    "type": "OF",
+    "date_of_birth": "2000-01-30",
+    "nationality": "Korea, republic of",
+    "country_code": "KOR",
+    "height": 178,
+    "weight": 82,
+    "jersey_number": 41,
+    "gender": "male"
+  },
+  "competitors": [
+    {
+      "id": "sr:competitor:249963",
+      "name": "Hanwha Eagles",
+      "country": "Republic of Korea",
+      "country_code": "KOR",
+      "abbreviation": "HAN",
+      "gender": "male"
+    }
+  ]
+}
